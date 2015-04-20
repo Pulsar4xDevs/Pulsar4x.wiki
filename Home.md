@@ -1,10 +1,12 @@
-Welcome to Pulsar4x. A fan-made project to recreate a more user-friendly and better optimized version of Aurora4x.
+# Welcome to Pulsar4x.  
+A fan-made project to recreate a more user-friendly and better optimized version of Aurora4x.
 
 
 Here is a [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).  
-And here is our [Subforum](http://aurora2.pentarch.org/index.php?board=169.0).  
+Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).   
 
+
+***
 
 Also we're recruiting. We nee people who:
 * Are interested, seriously if you are interested then that is all you really need to know , you can learn the rest "on the job".
@@ -13,3 +15,10 @@ Also we're recruiting. We nee people who:
 * Can do nice Art (we want to make a pretty UI)
 * Can work with JSON (there is a lot of data to be setup, research, names, gases, etc.)
 * Want to work on pulsar (seriously this is the important one, even if you don't know anything else YOU CAN LEARN)
+
+
+***
+
+## External Links   
+Our [Subforum](http://aurora2.pentarch.org/index.php?board=169.0).  
+IRC Channel on IRC Freenode per [Webclient](http://webchat.freenode.net/). Just Enter #Pulsar4x as your Channel.  
