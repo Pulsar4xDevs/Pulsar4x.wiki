@@ -2,4 +2,4 @@ Welcome to Pulsar4x. A fan-made project to recreate a more user-friendly and bet
 
 
 Here is a [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-And here is [What to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).
+And here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).
