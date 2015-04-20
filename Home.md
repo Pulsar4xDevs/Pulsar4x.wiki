@@ -8,7 +8,7 @@ Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).
 
 ***
 
-Also we're recruiting. We nee people who:
+Also we're recruiting. We need people who:
 * Are interested, seriously if you are interested then that is all you really need to know , you can learn the rest "on the job".
 * Can code C#, tho any language will do, we'll teach you C# (hell Nathan learnt C# to work on Pulsar)
 * Have experience with WPF/XAML.
