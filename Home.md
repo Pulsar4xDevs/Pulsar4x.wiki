@@ -2,7 +2,9 @@ Welcome to Pulsar4x. A fan-made project to recreate a more user-friendly and bet
 
 
 Here is a [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-And here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).
+Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).  
+And here is our [Subforum](http://aurora2.pentarch.org/index.php?board=169.0).  
+
 
 Also we're recruiting. We nee people who:
 * Are interested, seriously if you are interested then that is all you really need to know , you can learn the rest "on the job".
