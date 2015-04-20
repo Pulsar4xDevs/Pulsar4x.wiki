@@ -19,6 +19,6 @@ Also we're recruiting. We nee people who:
 
 ***
 
-## External Links   
+### External Links   
 Our [Subforum](http://aurora2.pentarch.org/index.php?board=169.0).  
 IRC Channel on IRC Freenode per [Webclient](http://webchat.freenode.net/). Just Enter #Pulsar4x as your Channel.  
