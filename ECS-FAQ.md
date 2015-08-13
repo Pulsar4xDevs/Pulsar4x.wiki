@@ -24,14 +24,14 @@ Note that an entity can have only one DataBlob of a given type
 #What EntityManager should be used to create an Entity?#
 That depends on what the entity does and where it operates: 
 
-12:40 <Rod-Serling> Facitons, ShipClasses, Technologies, Species, ComponentDefs
-12:40 <Rod-Serling> All stuff that should be on the GlobalManager
-12:40 <Rod-Serling> Ships, Populations, Components, those are things that should be on a system manager.
-12:41 <Rod-Serling> Ships needs a shipyard entity to spawn at, you're going to be getting the shipyard location, so pass in the shipyard entity and use it's manager.
-12:41 <Rod-Serling> Populations, the planet.
-12:41 <Rod-Serling> Components, the ship.
-12:42 <Rod-Serling> SystemManager is for concrete things
-12:42 <Rod-Serling> GlobalManager is for blueprints, prototypes, and ideas.
+ Facitons, ShipClasses, Technologies, Species, ComponentDefs
+ All stuff that should be on the GlobalManager
+ Ships, Populations, Components, those are things that should be on a system manager.
+ Ships needs a shipyard entity to spawn at, you're going to be getting the shipyard location, so pass in the shipyard entity and use it's manager.
+ Populations, the planet.
+ Components, the ship.
+ SystemManager is for concrete things
+ GlobalManager is for blueprints, prototypes, and ideas.
 
 #What About DataBlobs?#
 A list of DataBlobs makes up an entity.
@@ -45,8 +45,10 @@ Is normally created by a factory when creating an entity.
 
 #What is a StaticData object?#
 A StaticData object is a collection of data that does not change during the game.
-A StaticData object is a struct.
-Is normally created by a factory when creating DataBlobs for an entity. 
+A StaticData object is a struct (will probably be changed to a class in the future)
+Is loaded by the staticdata manager.
+Is what you might typically call "mod data"
+
 
 #What is a Factory?#
 A factory is used to create the DataBlobs and StaticData for an entity, and returns an entity.
