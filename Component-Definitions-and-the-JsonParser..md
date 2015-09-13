@@ -1,0 +1,211 @@
+quick dirty info on creating components and the Json Parsing.
+
+The parser uses NCalc http://ncalc.codeplex.com/
+allong with the default built in functions found here: 
+http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+
+There are also some custom ones created for use in Pulsar Json files.
+
+## TechSD ##
+TechSD is fairly straightforward and simple.
+
+### Tech Formula Fields: ###
+- DataFormula  
+- CostFormula      
+
+### Tech Parameters: ###
+Currently there is only one:
+- [Level]    
+Returns the Level that a faction currently has researched to for this Tech:
+    factionTechs.LevelforTech(tech));
+### Tech Formula ###
+Currently there are only the built in formula found here:
+http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+
+### Tech Json Example ###
+    "Name": "Maximum Engine Power Modifier",
+    "Description": "",
+    "ID": "b8ef73c7-2ef0-445e-8461-1e0508958a0e",
+    "MaxLevel": 7,
+    "DataFormula": "[Level] * 1.5",
+    "Category": "PowerAndPropulsion",
+    "Requirements": {
+        "List": []
+        },
+    "CostFormula": "[Level] * 1"
+
+### Tech C# Example ###
+    TechSD enginePowerModMax = new TechSD();
+    enginePowerModMax.ID = new Guid("b8ef73c7-2ef0-445e-8461-1e0508958a0e");
+    enginePowerModMax.MaxLevel = 7;
+    enginePowerModMax.DataFormula = "[Level] * 1.5";
+    enginePowerModMax.Name = "Maximum Engine Power Modifier";
+    enginePowerModMax.Description = "";
+    enginePowerModMax.Category = ResearchCategories.PowerAndPropulsion;
+    enginePowerModMax.CostFormula = "[Level] * 1";
+    enginePowerModMax.Requirements = new JDictionary<Guid, int>();
+
+## ComponentSD ##
+These define both Ship components, and Installations.
+The core of the game engine sees ShipComponents and Installations as the same type of object,
+they are both Entitys which are made up of DataBlobs that define their abilities.
+They are made up of a ComponentSD which contains a list of ComponentAbilitySD
+
+### ComponentSD Formula Fields: ###
+
+- SizeFormula    
+- HTKFormula    
+- CrewReqFormula    
+- MineralCostFormula This is actually an Dictionary<Guid,String>    
+- ResearchCostFormula    
+- CreditCostFormula    
+  
+### ComponentSD Parameters: ###
+
+As of this writing there are:
+- [Size]    
+- [Crew]
+- [HTK]
+- [ResearchCost]
+- [MineralCosts]
+- [CreditCost]
+- [GuidDict] This is a special one used to get a dictionary for the DataBlobArgs() function
+
+### Tech Formula ###
+As well as the built in ones found here:
+http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+We also have:
+- Ability(int index)
+- TechData(Guid techGuid)
+- DataBlobArgs() this will return a list<object> filled with each of the parameters fed it. used in an AbilitySD that has the DataBlobType set.
+
+
+### Component Json Example: Engine ###
+    "Name": "Engine",
+    "Description": "Moves a ship",
+    "ID": "e76bd999-ecd7-4511-ad41-6d0c59ca97e6",
+    "SizeFormula": "Ability(0)",
+    "SizeGuiHint": "GuiSelectionMaxMin",
+    "HTKFormula": "Max(1, [Size] / 100)",
+    "HTKGuiHint": "GuiTextDisplay",
+    "CrewReqFormula": "[Size]",
+    "CrewReqGuiHint": "GuiTextDisplay",
+    "MineralCostFormula": {
+    "List": [
+      {
+        "Key": "2d4b2866-aa4a-4b9a-b8aa-755fe509c0b3",
+        "Value": "[Size] * 8"
+      }
+    ]
+    },
+    "MineralCostGuiHint": "GuiTextDisplay",
+    "ResearchCostFormula": "[Size] * 10",
+    "ResearchCostGuiHint": "None",
+    "CreditCostFormula": "[Size]",
+    "CreditCostGuiHint": "GuiTextDisplay",
+    "MountType": {
+    "List": [
+      {
+        "Key": "ShipComponent",
+        "Value": true
+      },
+      {
+        "Key": "ShipCargo",
+        "Value": true
+      },
+      {
+        "Key": "PlanetFacility",
+        "Value": false
+      },
+      {
+        "Key": "PDS",
+        "Value": false
+      }
+    ]
+    },
+    "ComponentAbilitySDs": [
+    {
+      "Name": "Engine Size",
+      "Description": "",
+      "GuiHint": "GuiSelectionMaxMin",
+      "MaxFormula": "2500",
+      "MinFormula": "1",
+      "AbilityFormula": "250"
+    },
+    {
+      "Name": "Engine Type",
+      "Description": "Type of engine Tech",
+      "GuiHint": "GuiTechSelectionList",
+      "GuidDictionary": {
+        "List": [
+          {
+            "Key": "35608fe6-0d65-4a5f-b452-78a3e5e6ce2c",
+            "Value": ""
+          },
+          {
+            "Key": "c827d369-3f16-43ef-b112-7d5bcafb74c7",
+            "Value": ""
+          },
+          {
+            "Key": "db6818f3-99e9-46c1-b903-f3af978c38b2",
+            "Value": ""
+          },
+          {
+            "Key": "f3f10e56-9345-40cc-af42-342e7240355d",
+            "Value": ""
+          }
+        ]
+      },
+      "AbilityFormula": "TechData('f3f10e56-9345-40cc-af42-342e7240355d')"
+    },
+    {
+      "Name": "Engine Consumption vs Power",
+      "Description": "More Powerfull engines are less efficent for a given size",
+      "GuiHint": "GuiSelectionMaxMin",
+      "MaxFormula": "TechData('b8ef73c7-2ef0-445e-8461-1e0508958a0e')",
+      "MinFormula": "TechData('08fa4c4b-0ddb-4b3a-9190-724d715694de')",
+      "AbilityFormula": "1"
+    },
+    {
+      "Name": "Engine Power",
+      "Description": "Move Power for ship",
+      "GuiHint": "None",
+      "AbilityFormula": "Ability(1) * [Size]"
+    },
+    {
+      "Name": "Engine Power",
+      "Description": "Move Power for ship",
+      "GuiHint": "None",
+      "AbilityFormula": "DataBlobArgs(Ability(3))",
+      "AbilityDataBlobType": "Pulsar4X.ECSLib.EnginePowerDB"
+    },
+    {
+      "Name": "Fuel Consumption",
+      "Description": "From Tech",
+      "GuiHint": "None",
+      "AbilityFormula": "TechData('8557acb9-c764-44e7-8ee4-db2c2cebf0bc') * Pow(Ability(3), 2.25)"
+    },
+    {
+      "Name": "Fuel Consumption",
+      "Description": "Size Mod",
+      "GuiHint": "GuiTextDisplay",
+      "AbilityFormula": "DataBlobArgs(Ability(3) - Ability(3) * [Size] * 0.002)",
+      "AbilityDataBlobType": "Pulsar4X.ECSLib.FuelUseDB"
+    },
+    {
+      "Name": "Thermal Signature Reduction",
+      "Description": "",
+      "GuiHint": "GuiSelectionMaxMin",
+      "MaxFormula": "0",
+      "MinFormula": "0.5",
+      "AbilityFormula": "0"
+    },
+    {
+      "Name": "Thermal Signature",
+      "Description": "",
+      "GuiHint": "GuiTextDisplay",
+      "AbilityFormula": "DataBlobArgs(Ability(3) * Ability(7),0)",
+      "AbilityDataBlobType": "Pulsar4X.ECSLib.SensorSignatureDB"
+    }
+    ]
+            
