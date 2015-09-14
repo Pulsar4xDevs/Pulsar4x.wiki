@@ -1,4 +1,6 @@
 quick dirty info on creating components and the Json Parsing.
+! Note stuff may change, consider this info blutacked and written in pencil only !
+don't go making a whole bunch of components without expecting to have to modify them later. 
 
 The parser uses NCalc http://ncalc.codeplex.com/
 allong with the default built in functions found here: 
