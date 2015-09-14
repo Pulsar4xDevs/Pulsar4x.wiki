@@ -8,6 +8,8 @@ There are also some custom ones created for use in Pulsar Json files.
 
 ## TechSD ##
 TechSD is fairly straightforward and simple.
+The class for this is located here: https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-ShipComponents/Pulsar4X/Pulsar4X.ECSLib/StaticData/TechSD.cs
+*Note: this location will change once this branch gets merged, if the link does not work, please either update it or alert someone who can update it.
 
 ### Tech Formula Fields: ###
 - DataFormula  
@@ -51,6 +53,10 @@ These define both Ship components, and Installations.
 The core of the game engine sees ShipComponents and Installations as the same type of object,
 they are both Entitys which are made up of DataBlobs that define their abilities.
 They are made up of a ComponentSD which contains a list of ComponentAbilitySD
+
+Class can be found here: 
+https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-ShipComponents/Pulsar4X/Pulsar4X.ECSLib/StaticData/ComponentSD.cs
+*Note: this location will change once this branch gets merged, if the link does not work, please either update it or alert someone who can update it.
 
 ### ComponentSD Formula Fields: ###
 
