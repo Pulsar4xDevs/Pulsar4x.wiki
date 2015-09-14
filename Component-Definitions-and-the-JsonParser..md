@@ -17,7 +17,8 @@ TechSD is fairly straightforward and simple.
 Currently there is only one:
 - [Level]    
 Returns the Level that a faction currently has researched to for this Tech:
-    factionTechs.LevelforTech(tech));
+    factionTechs.LevelforTech(tech));   
+
 ### Tech Formula ###
 Currently there are only the built in formula found here:
 http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
