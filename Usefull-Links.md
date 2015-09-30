@@ -9,8 +9,8 @@ and also the atmosphere section for atmo gasses.
 http://nssdc.gsfc.nasa.gov/planetary/factsheet/
 
 
-usefull videos on MVVM: 
-good overview and a little more history/basics:  
+Usefull videos on MVVM:   
+Good overview and a little more history/basics:  
 https://www.youtube.com/watch?v=z5t90kvagTw  
 longer but a good practical step by step, and a bit more detailed:    
 https://www.youtube.com/watch?v=q-yho2LfQ0Q  
