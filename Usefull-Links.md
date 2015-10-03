@@ -14,3 +14,5 @@ Good overview and a little more history/basics:
 https://www.youtube.com/watch?v=z5t90kvagTw  
 longer but a good practical step by step, and a bit more detailed:    
 https://www.youtube.com/watch?v=q-yho2LfQ0Q  
+this is a fairly good written doc on MVVM in WPF:
+https://msdn.microsoft.com/en-us/magazine/dd419663.aspx
