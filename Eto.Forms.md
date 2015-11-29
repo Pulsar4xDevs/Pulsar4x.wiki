@@ -14,13 +14,32 @@ Eto.Forms Panel(Json)
 Eto.Forms Panel(Xaml)
 
 I'm writing this wiki as I do this myself, so I'm guessing here, but I think the plain Panel is like you're oldschool winforms where you do it all in the 'codebehind'
-Panel(Json) and Panel(Xaml) are your more wpf/mvvm style, described in json or xaml respectivly.
+Panel(Json) and Panel(Xaml) are your more wpf/mvvm style, described in json or xaml respectively.
 I'm going to have a go at converting my previously created wpf ScientistUC to eto so I'm going to try Panel(xaml) and hope I don't have to do *too* much to convert it.
 
 Next you'll get a set of options for the base class, I'm choosing Panel here since it's a usercontrol that's meant to be a subcomponent of a form.
 
-and that's about as far as I got today, attempting to figure out how to get anything other than 
-    <Label></Label> 
-was painfull. 
+after VS has requested installing the xaml serialiser or whatever it was and blah blah, you should get a split screen view, the top is a visual feedback of the xaml code you write in teh bottom half. 
 
+first gotcha is that <Grid> in Eto is an abstract class, you'll want one of it's children. I went with 
+    <TableLayout>  
+second gotcha is that you add objects to the cells instead of the WPF way of setting the row and column on the object ie:  
+WPF:     
 
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="24"/>
+        <RowDefinition Height="24"/>
+      </Grid.RowDefinitions>
+    </Grid>
+    <Label  Grid.Row="0" Grid.Column="0" Text="FirstLabel" />
+    <Label  Grid.Row="0" Grid.Column="1" Text="SecondLabel" />
+
+ETO:     
+
+    <TableLayout>
+      <TableRow>
+        <Label Text="FirstLabel" />
+        <Label Text="SecondLabel" />
+      </TableRow>
+    </TableLayout>
