@@ -1,0 +1,24 @@
+#Stuff about Eto.Forms go here.
+
+
+#How to setup Visual Studio:
+To start creating Eto forms you'll want to get the Eto.Forms Visual Studio Addin.
+This will give you the templates for creating a new view.
+It's pretty easy, just follow the simple instructions here:
+https://github.com/picoe/Eto/wiki/Quick-Start 
+
+Once that's downloaded, installed and VS has restarted, you should be able to Add, New Item, Eto.Forms...
+you've got three options from there:
+Eto.Forms Panel
+Eto.Forms Panel(Json)
+Eto.Forms Panel(Xaml)
+
+I'm writing this wiki as I do this myself, so I'm guessing here, but I think the plain Panel is like you're oldschool winforms where you do it all in the 'codebehind'
+Panel(Json) and Panel(Xaml) are your more wpf/mvvm style, described in json or xaml respectivly.
+I'm going to have a go at converting my previously created wpf ScientistUC to eto so I'm going to try Panel(xaml) and hope I don't have to do *too* much to convert it.
+
+Next you'll get a set of options for the base class, I'm choosing Panel here since it's a usercontrol that's meant to be a subcomponent of a form.
+
+and that's about as far as I got today, attempting to figure out how to get anything other than <Label></Label> was painfull. 
+
+
