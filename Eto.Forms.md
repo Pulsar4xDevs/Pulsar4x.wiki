@@ -19,6 +19,8 @@ I'm going to have a go at converting my previously created wpf ScientistUC to et
 
 Next you'll get a set of options for the base class, I'm choosing Panel here since it's a usercontrol that's meant to be a subcomponent of a form.
 
-and that's about as far as I got today, attempting to figure out how to get anything other than <Label></Label> was painfull. 
+and that's about as far as I got today, attempting to figure out how to get anything other than 
+    <Label></Label> 
+was painfull. 
 
 
