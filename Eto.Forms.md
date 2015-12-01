@@ -21,8 +21,7 @@ Next you'll get a set of options for the base class, I'm choosing Panel here sin
 
 after VS has requested installing the xaml serialiser or whatever it was and blah blah, you should get a split screen view, the top is a visual feedback of the xaml code you write in teh bottom half. 
 
-first gotcha is that <Grid> in Eto is an abstract class, you'll want one of it's children. I went with 
-    <TableLayout>  
+first gotcha is that `<Grid>` in Eto is an abstract class, you'll want one of it's children. I went with `<TableLayout>`  
 second gotcha is that you add objects to the cells instead of the WPF way of setting the row and column on the object ie:  
 WPF:     
 
@@ -43,3 +42,15 @@ ETO:
         <Label Text="SecondLabel" />
       </TableRow>
     </TableLayout>
+
+##DataBinding: 
+The version we're using currently doesn't have full databinding in the xaml, there is a limited amount however in eto's dev branch, and will be expanded on, till we've got that version of the eto lib in pulsar though, we'll have to do much of it in the "behind code"
+
+##Other Differences:
+###Control referencing:
+In WPF Xaml we set the control name thus:  
+`<Label Name="MyFooName"/>`  
+In xeto we do it with ID:    
+`<Label ID="MyFooName"/>`
+
+
