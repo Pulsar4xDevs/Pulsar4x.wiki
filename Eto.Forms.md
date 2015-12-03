@@ -49,7 +49,7 @@ The version we're using currently doesn't have full databinding in the xaml, the
 ###Databinding modes:
 Eto supports dual way databinding as well as one way (either direction). There are two forms of databinding: direct and indirect (delegated). 
 
-Delegated dualbinding is what you will use to bind the form elements to the vm, via the dataContext variable (every form control has this). Most form elements have simple shortcuts to bind properties indirectly. Indirect is also what you **must** use if you write the bindings in xeto.
+Delegated dualbinding is what you will use to bind the form elements to the VM, via the dataContext variable (every form control has this). Most form elements have simple shortcuts to bind properties indirectly. Indirect is also what you **must** use if you write the bindings in xeto.
 
 Direct is useful if you want to bind two completely arbitrary properties together (same type of course), or if you need to bind on some property or subproperty that is not directly accessible on the VM. For example, if you set the VM as the dataContext (this is the normal way to do things), you cannot indirectly bind to inner data of that VM. Eg, If a VM has the property StarSystem, you *can* bind that to a form element (say a select box of star systems) and it is handled fine, but you *cannot* indirectly bind to StarSystem's properties, say StarSystems.Stars. That requires a direct binding.
 
