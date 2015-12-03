@@ -46,6 +46,9 @@ ETO:
 ##DataBinding: 
 The version we're using currently doesn't have full databinding in the xaml, there is a limited amount however in eto's dev branch, and will be expanded on, till we've got that version of the eto lib in pulsar though, we'll have to do much of it in the "behind code"
 
+###Databinding modes:
+Eto supports dual way databinding as well as one way (either direction). There are two forms of databinding, direct and delegated (indirect). Delegated dualbinding is what you will use to bind the form elements to the vm, via the dataContext variable (every form control has this). Most form elements have simple shortcuts to bind properties to. Direct is useful if you want to bind two completely arbitrary properties together (same type of course), or if you need to bind on some property or subproperty that is not directly accessible on the VM. For example, if you set the VM as the dataContext (this is the normal way to do things), you cannot indirectly bind to inner data of that VM. Eg, If a VM has the property StarSystem, you *can* bind that to a form element (say a select box of star systems) and it is handled fine, but you *cannot* indirectly bind to StarSystem's properties, say StarSystems.Stars.
+
 ##Other Differences:
 ###Control referencing:
 In WPF Xaml we set the control name thus:  
