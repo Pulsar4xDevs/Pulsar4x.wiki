@@ -44,8 +44,16 @@ ETO:
     </TableLayout>
 
 ##DataBinding: 
-The version we're using currently doesn't have full databinding in the xaml, there is a limited amount however in eto's dev branch, and will be expanded on, till we've got that version of the eto lib in pulsar though, we'll have to do much of it in the "behind code"
+Eto doesn't yet have full databinding in the xaml, there is a limited amount however:
+  
+    <Label Text ="{Binding ParameterName}" />
+    <NumericUpDown Value="{Binding ParameterName}"/>
+    <CheckBox Checked ="{Binding ParameterName}" />
 
+Remember to set the datacontext to the viewmodel in the xeto.cs.   
+more technical databinding needs to be done in the xeto.cs, and typically uses fancy lambda.  
+note that StackLayout doesn't have databinding, and ListBox doesn't support custom controls. (hopefully we'll get a ListView in the future which will work like ListBox but support custom controls?)
+ 
 ###Databinding modes:
 Eto supports dual way databinding as well as one way (either direction). There are two forms of databinding: direct and indirect (delegated). 
 
@@ -61,6 +69,27 @@ check here for more info: https://github.com/picoe/Eto/wiki/Data-Binding
 ###Control referencing:
 In WPF Xaml we set the control name thus:  
 `<Label Name="MyFooName"/>`  
-In xeto we do it with ID:    
-`<Label ID="MyFooName"/>`
+In xeto we typically do it with ID:    
+`<Label ID="MyFooName"/>`  
+or with `x:Name`  
+`<c:JobAbilityView x:Name="RefinaryAbilityView" />` 
 
+Note the above is a custom control, at the moment there's a bug with the portable.xaml which requires us to use the above method instead of the ID for custom controls. 
+also note that to use custom controls in the xeto you'll need to set the namespace for it, ie as for the above example setting c as the namespace :
+
+    <Panel
+    xmlns="http://schema.picoe.ca/eto.forms" 
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  
+    xmlns:c="clr-namespace:Pulsar4X.CrossPlatformUI.Views;assembly=Pulsar4X.CrossPlatformUI"
+    >  
+
+
+##Dictionarys:
+Dictionaries are a pain, even in WPF. I've created a DictionaryVM in the ViewModels namespace.
+this inherits from IDictionary but has an ObservibleCollection DisplayList to databind your view to.
+when initialising the DictionaryVM set whether it should display the keys or the values:  
+`DictionaryVM myDict = new DictionaryVM(DisplayMode.Key);` (or DisplayMode.Value)  
+to get the key or the value:  
+`var someVal = myDict.GetValue(indexOfDisplayListEntry);`  (or mydict.GetKey respectively)  
+
+It uses two dictionaries to keep track of the kvp to index relationship, so while it's fairly quick to lookup it's probably not particularly memory efficient. 
