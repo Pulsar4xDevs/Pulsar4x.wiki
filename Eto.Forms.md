@@ -93,3 +93,18 @@ to get the key or the value:
 `var someVal = myDict.GetValue(indexOfDisplayListEntry);`  (or mydict.GetKey respectively)  
 
 It uses two dictionaries to keep track of the kvp to index relationship, so while it's fairly quick to lookup it's probably not particularly memory efficient. 
+
+bind it to a combobox in the xeto.cs like this:
+
+    myComboBox.BindDataContext(c => c.DataStore, (DictionaryVM<Guid, string> m) => m.DisplayList);
+    myComboBox.SelectedIndexBinding.BindDataContext((DictionaryVM<Guid, string> m) => m.SelectedIndex);
+
+note that the above does not need to know what the viewmodel/datacontext type is. 
+
+set the datacontext either in the exto.cs:
+      
+    myComboBox.DataContext = viewModel.myDictionaryVM;
+Or in the xaml:
+    
+    <ComboBox ID="myComboBox" DataContext="{Binding myDictionaryVM}" />  
+
