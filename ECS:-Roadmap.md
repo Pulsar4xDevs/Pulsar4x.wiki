@@ -1,6 +1,6 @@
 #ECS: Roadmap#
 
-This is a rough roadmap for the ECS re-write. It is really hear to give us some short term goals and help define where/when we should release. In addition following this should help us get to a playable state and hopefully stay there. this should be a rough guide only.
+This is a rough roadmap for the ECS re-write. It is really here to give us some short term goals and help define where/when we should release. In addition following this should help us get to a playable state and hopefully stay there. this should be a rough guide only.
 
 Also this roadmap doesn't take into account the UI. as a general rule a minimal UI should be present for each feature. Developers are discouraged from developing UI that doesn't work due to missing features in the engine.
 
