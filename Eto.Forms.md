@@ -108,7 +108,7 @@ also note that to use custom controls in the xeto you'll need to set the namespa
 Dictionaries are a pain, even in WPF. I've created a DictionaryVM in the ViewModels namespace.
 this inherits from IDictionary but has an ObservibleCollection DisplayList to databind your view to.
 when initialising the DictionaryVM set whether it should display the keys or the values:  
-`DictionaryVM myDict = new DictionaryVM(DisplayMode.Key);` (or DisplayMode.Value)  
+`DictionaryVM myDict = new DictionaryVM<SomeRandomType, string>(DisplayMode.Key);` (or DictionaryVM<string, SomeRandomType>(DisplayMode.Value))  
 to get the key or the value:  
 `var someVal = myDict.GetValue(indexOfDisplayListEntry);`  (or mydict.GetKey respectively)  
 
