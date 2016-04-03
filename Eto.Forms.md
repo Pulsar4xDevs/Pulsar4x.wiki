@@ -64,6 +64,26 @@ Direct is useful if you want to bind two completely arbitrary properties togethe
 check out Views/SystemView for one example
 
 check here for more info: https://github.com/picoe/Eto/wiki/Data-Binding
+###Setting the DataContext/Viewmodel:
+
+Idealy, you want to be able to bind the viewmodel from the xaml:
+
+    <c:myCustomFooView x:Name="MyCusomFoo" DataContext:"{Binding MyFooVMProperty}"/>
+
+this works well when you have a parent view with child views. the parent viewmodel has a public property: 
+
+    public FooVM MyFooVMProperty {get;set;}
+
+
+sometimes you have to handle the viewmodel as a specific type in the xeto.cs though. 
+the easiest way is to have the xeto.cs constructor take the viewmodel as a parameter, or to to have a public method which takes the viewmodel and sets the datacontext:
+
+    public void SetViewmodel(FooVM viewmodel)
+    { DataContext = viewmodel; }
+
+doing this may be necessary if you've got a StackLayout that is going to hold a number of custom views.  
+
+it *is* possible to cast the datacontext to a type and use that, though I was unable to reliably do this on the DataContextChanged event. 
 
 ##Other Differences:
 ###Control referencing:
@@ -108,3 +128,6 @@ Or in the xaml:
     
     <ComboBox ID="myComboBox" DataContext="{Binding myDictionaryVM}" />  
 
+
+you can then do fancy stuff in the viewmodel like listening for the myDictionaryVM.SelectionChangedEvent which will give you what the index was, and what it is now. 
+you can use the SelectedKey property to get the object at the currently selected index, or the SelectedValue for the current value. 
