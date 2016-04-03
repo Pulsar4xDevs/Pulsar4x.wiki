@@ -43,6 +43,7 @@ Goal: Add civilian commanders
 * Add Sectors to factions, allow Sector Governors.
 * Add sector Command Installation
 * Add Commander Training Facility/Installation.
+* Add sector/Governance related research.
 
 ###Release 4###
 
@@ -55,17 +56,19 @@ Goal: Civilian shipping - Basic.
 * Add placeholder Engineering Space Component (again full implementation can wait as civs don't do maintenance)
 * Add Crew space Component
 * Add Cargo Hold Component
+* Add research for all of these ship components.
 * Add the ability to build Ships
 * Add the ability to Move installations
+* Add shipyard rate/cost research.
 
 ###Release 5###
 
 Goal: Civilian shipping Cont.
 
-* Add Cryo Hold Component
+* Add Cryo Hold Component and Research
 * Add the ability to move Population
 * Add ship commanders in a basic fashion.
-* Add Geo Scanners
+* Add Geo Scanners component and Research
 * Starting this release minerals on bodies should be hidden until scanned.
 
 ###Release 6###
@@ -76,8 +79,8 @@ Goal: Develop the galaxy.
 * Start generating Jump points, things to consider:
     * Decide how to generate links, pure randomly or in a pattern, e.g. spiral, sphere, tree, circular web, etc.
     * Decide how many jump points should be in each system.
-* Add Grav point survey (as civ component).
-* Add Jump Engine Component.
+* Add Grav point survey component(as civ component). Also add the research.
+* Add Jump Engine Component and research.
 
 ###Release 7###
 
@@ -87,6 +90,7 @@ Goal: More Construction and Mining
     * A full list of minable minerals/gases. e.g. be nice if there were some gases that only occurred on gas giants needed for specific tech.
     * More refined products.
 * Add some other installations like Auto mines, Mass drivers, Space ports, Finacial Centres, etc. (note we might want to think about what we really want to do here to help differentiate from Aurora).
+* Add some of the missing Civ economy Techs, like Wealth Generation.
 
 ###Release 8###
 
@@ -96,6 +100,7 @@ Goal: Terraforming etc.
 * Add Terraforming Installation
 * Add terraforming> It would be worth considering how this would work, i.e. does it take into account surface water, presence of basic/advanced life, etc. It can be more than gases.\
 * Add infrastructure installation
+* Add terraforming Research.
 
 ###Release 9###
 
@@ -103,19 +108,22 @@ Goal: Industrial Shipping
 
 * Add the follow Ship Components:
      * Construction Modules
-     * Refinery Modules 
+     * Refinery Modules
+     * Terraforming Module. 
      * Mining Modules (one for solids one for gases maybe?)
      * Tractors
      * Space habs
      * Cargo handling
+* Add Research for the above modules.
 
 ###Release 10###
 
-Goal: Space Stations
+Goal: Space Stations. This needs some more design work before implementation.
 
 * Add jump gate component (special as it can only be built on s station).
 * Allow the creation of a space station on a specific orbit. 
 * Allow the construction of a station on a jump gate (would get a free gate component?). this would not have an orbit.
+* Add in any related Research.
 
 ###Release 11###
 
@@ -152,3 +160,26 @@ The following are power goals for the Civ economy. None of this is needed for a 
 ##Phase 1: Military##
 
 Anything related to Combat. I suggest this be sub divided into Space based combat and Ground based combat. I would leave ground based combat to last. This phase should only be started once the economy is mostly done. Release details to be decided.
+
+The following covers only space based combat. Instead of Auroras simple style of ground combat I expect we will want something more. Someone should really write up a design doc for it before we lay down a roadmap.
+
+###Release 1###
+
+Goal: Get some ground work done, specifically Commanders.
+Prerequisites: Economy Release 5 should be completed before starting on this. The basic commander stuff is needed.
+
+* Add Ranks and Promotions. Ranks should be customizable by the player (static Data). Promotions should be based on a variety of factors.
+* Add most (if not all) of the various Commander bonuses etc.
+* Add the ability for the player to award medals.
+* Add tracking of an officers career.
+* Add Flag Bridge component.
+
+###Release 2###
+
+Goal: More ground Work. Naval Organization. 
+
+* Allow ships to be formed into task groups/units that can be commanded as a single entity.
+* Setup creation of Command branches with flag offices as commanders and junior offices as staff.
+* Allow ships/TaskGroups to be put under the command of a flag officer.
+* Allow flag offices to be placed under the command of more senior flag offices. Then  end result should be a tree like structure for Naval Organization.
+* Make Commander bonuses propagate down the Naval Organization tree.
