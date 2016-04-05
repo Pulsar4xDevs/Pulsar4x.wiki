@@ -131,3 +131,9 @@ Or in the xaml:
 
 you can then do fancy stuff in the viewmodel like listening for the myDictionaryVM.SelectionChangedEvent which will give you what the index was, and what it is now. 
 you can use the SelectedKey property to get the object at the currently selected index, or the SelectedValue for the current value. 
+
+
+#Help!
+##I'm getting an InvalidCastException "Object must implment IConvertable"  
+yeah this is an annoying one, I'm going to start adding things to this list as I come across them:
+* ComboBox is binding datastore instead of datacontext  ie `<ComboBox ID="myComboBox" DataStore="{Binding myDictionaryVM}" />`
