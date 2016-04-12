@@ -6,7 +6,7 @@ Also this roadmap doesn't take into account the UI. as a general rule a minimal 
 
 Ideally each release shouldn't take more then a month or so to complete.
 
-##Phase 1: Economy##
+##Phase 1: Industry & Economy##
 
 As the economy is generally simpler then most of the Combat stuff work on the economy should start there.
 
@@ -15,20 +15,22 @@ As the economy is generally simpler then most of the Combat stuff work on the ec
 Goal: Most basic possible construction cycle.
 
 * System Generation (done)
-* Factions (minimum possible)
-* Colonies (minimum Possible)
+* Factions (minimum possible) (done)
+* Colonies (minimum Possible) 
 * Installations:
-    * Construction factories
-    * Mines
-    * Refineries (maybe just with a simple reaction for now, to prototype, expand on it later as needed)
-* Constructions Cycle. it should be possible to build new factories, mines and Refineries using refined minerials. you should also be able to Mine minerals and Refine minerals. i.e. the process should be self sustaining.
+    * Construction factories (needs Industry UI work)
+    * Mines (done)
+    * Refineries (maybe just with a simple reaction for now, to prototype, expand on it later as needed) (needs Industry UI work)
+* Constructions Cycle. it should be possible to build new factories, mines and Refineries using refined minerials. you should also be able to Mine minerals and Refine minerals. i.e. the process should be self sustaining. (needs Industry UI work)
+* GameTick and UI refresh update. 
 
 ###Release 2###
 
 Goal: Expand on construction cycle, add research.
-
-* Add population to colonies (will require a minimum possible implementation of species I think)
+* Save/Load fixes and full test suite for save/load. 
+* Add population to colonies (will require a minimum possible implementation of species I think) (done? work could be done on a species creation ui)
 * Add population growth
+* Add Currency
 * Add Wealth generation to colonies based on population size.
 * Make existing installations use wealth.
 * Add research labs
