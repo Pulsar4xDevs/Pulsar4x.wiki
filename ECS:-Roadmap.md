@@ -56,19 +56,19 @@ Goal: Civilian shipping - Basic.
 * Add placeholder engine Component (placeholder for now, actual advanced engine stuff can wait for Military later)
 * Add Fuel Tank Component
 * Add placeholder Engineering Space Component (again full implementation can wait as civs don't do maintenance)
-* Add Crew space Component
-* Add Cargo Hold Component
-* Add research for all of these ship components.
 * Add the ability to build Ships
-* Add the ability to Move installations
+* Add Crew space Component
+* Add research for all of these ship components.
 * Add shipyard rate/cost research.
 
 ###Release 5###
-
 Goal: Civilian shipping Cont.
 
+* Add Cargo Hold Component
+* Add the ability to Move installations
 * Add Cryo Hold Component and Research
 * Add the ability to move Population
+* Add a view and viewmodel to move cargo between entites, should be just two CargoViews with some extra buttons. CargoView and viewmmodel will need updating to enable selection of a row. 
 * Add ship commanders in a basic fashion.
 * Add Geo Scanners component and Research
 * Starting this release minerals on bodies should be hidden until scanned.
