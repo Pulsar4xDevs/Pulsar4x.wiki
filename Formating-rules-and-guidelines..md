@@ -19,15 +19,15 @@ We follow typical .net rules, if you've got access to resharper, the defaults ar
           /// <summary>
           /// public Methods and Functions *should* always have an intelisense summary
           /// </summary>
-          /// <param name="bodyGuid"></param>
+          /// <param name="someParameter"></param>
           public void MethodsAndFunctions(string someParameter) //and parameters should be lowerCamelCase
           {}
         }
 
 
-Method and Function length should not be too long. normal rules apply here. 
-Line length should not be too long, but since these days we all have wide screens, this is a bit rule of thumb.
-Names should be descriptive of what they do, but not overly long add comments if the name is not enough. 
-Spelling: if you find a variable, Method, function whatever name that's miss spelled and it annoys you, then go ahead and change it. bar that the spelling is not just a US vs everyone else spelling difference, in that case don't be a pedant. 
+Method and Function length should not be too long. normal rules apply here.   
+Line length should not be too long, but since these days we all have wide screens these days, this is a bit rule of thumb.  
+Names should be descriptive of what they do, but not overly long. Add comments if the name is not enough.   
+Spelling: if you find a variable, Method, function whatever name that's miss spelled and it annoys you, then go ahead and change it. excepting that the spelling is just a US vs everyone else spelling difference, in that case don't be a pedant. 
 
 These rules are to aid readability and maintainability. it helps when someone else is looking at your code if the whole project follows similar rules, and it's as obvious as possible what the code does. 
