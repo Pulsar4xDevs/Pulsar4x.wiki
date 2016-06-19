@@ -1,0 +1,21 @@
+Entities are made up of a number of Ability Datablobs.
+these abilities get their values from Components.
+Components are Entities which are made up of Attribute Datablobs.   
+
+An high level Entity has a ComponentInstanceDB which contains a dictionary of Component type entities. 
+thid dictionary holds the Entity of a component as a key, and a list of ComponentInstance as a value:
+@public Dictionary<Entity, List<ComponentInstance>> SpecificInstances { get; internal set; } = new Dictionary<Entity, List<ComponentInstance>>();@
+
+Note that a high level component does not contain a separate instance of each Component Entity that it has.
+instead it has a single instance of the Component Entity which describes the Component, then has an SpecificInstance class for each instance of that entity, which describes how damaged it is for example. 
+
+A ship might have several engines of a specific engine design, so the ComponentInstanceDB dictionary would have that design entity as a Key, and then several SpecificInstances as a value. 
+A colony might have several Mine Components, and the ComponentInstanceDB dictionary would have that mine design entity as a Key and several SpecificInstances as a value. 
+
+Currently the AbilityDatablobs are somewhat specific to the type of entity, ie we have ColonyMining etc. 
+I'm intending to make these more generic, since a ship should be able to have the Mining Ability. 
+before we can do this however, we need to define how restrictions on these abilitys will work.
+we can't for exampe have a ship with the mining ability mining from deep space. 
+currently the ColonyMineingDB is getting it's parent planet via the ColonyInfoDB.
+we need to break the Abilities away from the ColonyInfoDB and ShipInfoDB and allow them to be more generic. 
+
