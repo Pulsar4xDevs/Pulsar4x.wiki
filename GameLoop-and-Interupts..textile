@@ -14,8 +14,12 @@ once all the SystemSubpulses have completed it updates the (DateTime) GameGlobal
 This event can be listened to for updating the UI.
 after this  has been completed, if the timespan is less than the Ticklength, it'll repeat the process. otherwise it'll wait for the TickFrequency. 
 
-The SystemSubpulses are very similar and work nearly exactly the same as the above.
-checks for SystemInterupts,  processors relevant to the interrupt, then runs the movement processor on any entity with a PropulsionDB, updates the SystemLocalDateTime, which fires the SystemDateChangedEvent (which can also be subscribed to for ui updates) and repeats the process till the SystemLocalDateTime is at the target DateTime given to it by the TimeLoop. 
+The SystemSubpulses are very similar and work nearly exactly the same as the above: 
+Checks for SystemInterupts, 
+Runs the movement processor on any entity with a PropulsionDB, 
+Processors relevant to the interrupt (if any),   
+Updates the SystemLocalDateTime, which fires the SystemDateChangedEvent (which can be subscribed to for ui updates) 
+Repeats the process till the SystemLocalDateTime is at the target DateTime given to it by the TimeLoop. 
 
 Threading:
 TimeLoop and SystemSubpulses both have code so that the master(UI) thread can subscribe to the GameGlobalDateTime and SystemLocalDateTime events, and these events will be marshalled to the master(UI) thread by the TimeLoop or System
