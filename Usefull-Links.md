@@ -1,4 +1,8 @@
 
+#Programing # Architecture:
+A very good book on archtectural paterns, highly recomended: 
+http://gameprogrammingpatterns.com/contents.html
+
 # Orbits etc links:
 https://en.wikipedia.org/wiki/Kepler_orbit
 https://en.wikipedia.org/wiki/Orbital_elements
