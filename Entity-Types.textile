@@ -1,0 +1,33 @@
+Pulsar has several different entity types, and a number of subtypes. 
+entities are defined by what datablobs they have.
+
+*SystemBody Entities*:
+These are Stars, Planets, Asteroids, etc etc. 
+
+
+*Colony and Ship Entities*:
+These are High level entities which have a ComponentInstancesDB which is a dictionary of lower order Component entities.
+Colonies are tied to a planet entity and cannot move. 
+They have a ColonyInfoDB.
+Ships are sometimes tied to a planet and sometimes not. (TODO find a more generic way to define how entities are tied or linked to a planet, currently this is defined in the colonyInfoDB. maybe check for an orbitDB, then check the distance to the parent?)
+Ships are very similar to colony entities and have a ShipInfoDB.
+Ships may or may not have a PropulsionDB (might rename this DB in the future to MovementAbilityDB or something)
+Both have a number of XxxAbilityDB types which give the entity it's functions, these abilityDB are typicaly added to the entity by installing a Component Entity via a factory. 
+I'm attempting to make these entities even more similar than they currently are, and get away from the Ability 
+
+*Components*
+Components and installations are nearly exactly the same thing, and there is very little to differentiate them from each other bar the ComponentMountType enum in the ComponentInfoDB 
+One key thing to be aware of however is that components are made up of two entity types.
+
+*ComponentInstanceEntity:*
+This a MidLevel Entity that gets installed on a ship or a colony entity via a factory (or processor?)
+it contains a ComponentInstanceInfoDB which holds data such as hitpoints remaining, whether it's enabled or disabled, and holds a reference to its ComponentDesignEntity.
+it can also hold AbilityDB.
+this is the actively changing part of a component.
+
+*Component Design Entity*
+This is a lower level entity which typically does not change after it's been created ingame. 
+it has a ComponentInfoDB which holds data that is simular across all Component Designs, such as Size, initial HTK, Crew or Population requirements, MountType etc. 
+It contains a number of XxxAtbDB or ComponentAttributeDB.
+it is created by the user when designed in the UI.
+its type is defined via a ComponentTemplateSD. see "Component Definitions":https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Component-Definitions-and-the-JsonParser.
