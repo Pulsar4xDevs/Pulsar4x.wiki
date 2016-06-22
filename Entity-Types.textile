@@ -24,6 +24,8 @@ This a MidLevel Entity that gets installed on a ship or a colony entity via a fa
 it contains a ComponentInstanceInfoDB which holds data such as hitpoints remaining, whether it's enabled or disabled, and holds a reference to its ComponentDesignEntity.
 it can also hold AbilityDB.
 this is the actively changing part of a component.
+it is created from a Component Design Entity. 
+When it is created it may give AbilityDB to the parent ship or colony, or the AbilityDB may be added to itself, depending on the related AtbDb. 
 
 *Component Design Entity*
 This is a lower level entity which typically does not change after it's been created ingame. 
