@@ -34,27 +34,26 @@ That depends on what the entity does and where it operates:
  GlobalManager is for blueprints, prototypes, and ideas.
 
 #What About DataBlobs?#
-A list of DataBlobs makes up an entity.
-A DataBlob is a collection of data that will change during the game.
-A DataBlob cannot contain another DataBlob.
-A DataBlob can contain an Entity, a list, or a dictionary of Entities.
-note that when using an dictionary which has a key that is an entity, a JDictionary should be used.
-A DataBlob can contain an StaticData object, a list, or dictionary of StaticData objects.
-again note that when using a StaticData object as a key in a dictionary, a JDictionary should be used.
+A list of DataBlobs makes up an entity.  
+A DataBlob is a collection of data that will change during the game.  
+A DataBlob cannot contain another DataBlob.  
+A DataBlob can contain an Entity, a list, or dictionary of Entities.  
+A DataBlob can contain an StaticData object, a list, or dictionary of StaticData objects.  
 Is normally created by a factory when creating an entity.
 
 #What is a StaticData object?#
-A StaticData object is a collection of data that does not change during the game.
-A StaticData object is a struct (will probably be changed to a class in the future)
-Is loaded by the staticdata manager.
-Is what you might typically call "mod data"
+A StaticData object is a collection of data that does not change during the game.  
+A StaticData object is a struct (will probably be changed to a class in the future)  
+Is loaded by the staticdata manager.  
+Is what you might typically call "mod data"  
 
 
 #What is a Factory?#
-A factory is used to create the DataBlobs and StaticData for an entity, and returns an entity.
+A factory is used to create the DataBlobs and StaticData for an entity, and returns an entity.  
 
 #What is a Processor?#
 A Processor contains the game logic code and does most the heavy lifting. 
-[2015-04-13 12:39:42] <intercross> From where Processor's Process are called?
-[2015-04-13 12:40:24] <Rod-Serling> Lines 222-225 in Game.cs
-[2015-04-13 12:41:26] <Rod-Serling> To add a processor to that list, add it manually around lines 99-102 of Game.cs
+
+A processor is typically triggered via the SystemSubPulses.AddSystemInterupt(DateTime nextDateTime, PulseActionEnum action)  
+or SystemSubPulses.AddEntityInterupt(DateTime nextDateTime, PulseActionEnum action, Entity entity)
+see: https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts. for more info on those. 
