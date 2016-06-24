@@ -39,6 +39,7 @@ A DataBlob is a collection of data that will change during the game.
 A DataBlob cannot contain another DataBlob.  
 A DataBlob can contain an Entity, a list, or dictionary of Entities.  
 A DataBlob can contain an StaticData object, a list, or dictionary of StaticData objects.  
+A DataBlob should not normally contain logic.  
 Is normally created by a factory when creating an entity.
 
 #What is a StaticData object?#
@@ -54,6 +55,6 @@ A factory is used to create the DataBlobs and StaticData for an entity, and retu
 #What is a Processor?#
 A Processor contains the game logic code and does most the heavy lifting. 
 
-A processor is typically triggered via the `SystemSubPulses.AddSystemInterupt(DateTime nextDateTime, PulseActionEnum action) ` 
+A processor is typically triggered via the `SystemSubPulses.AddSystemInterupt(DateTime nextDateTime, PulseActionEnum action)` 
 or `SystemSubPulses.AddEntityInterupt(DateTime nextDateTime, PulseActionEnum action, Entity entity)`
 see: https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts. for more info on those. 
