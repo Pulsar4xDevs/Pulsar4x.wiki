@@ -54,6 +54,6 @@ A factory is used to create the DataBlobs and StaticData for an entity, and retu
 #What is a Processor?#
 A Processor contains the game logic code and does most the heavy lifting. 
 
-A processor is typically triggered via the SystemSubPulses.AddSystemInterupt(DateTime nextDateTime, PulseActionEnum action)  
-or SystemSubPulses.AddEntityInterupt(DateTime nextDateTime, PulseActionEnum action, Entity entity)
+A processor is typically triggered via the `SystemSubPulses.AddSystemInterupt(DateTime nextDateTime, PulseActionEnum action) ` 
+or `SystemSubPulses.AddEntityInterupt(DateTime nextDateTime, PulseActionEnum action, Entity entity)`
 see: https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts. for more info on those. 
