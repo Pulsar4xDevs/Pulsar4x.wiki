@@ -6,7 +6,7 @@ These are Stars, Planets, Asteroids, etc etc.
 
 
 *Colony and Ship Entities*:
-These are High level entities which have a ComponentInstancesDB which is a dictionary of lower order Component entities.
+These are High level "Parent" entities which have a ComponentInstancesDB which is a dictionary of lower order Component entities.
 Colonies are tied to a planet entity and cannot move. 
 They have a ColonyInfoDB.
 Ships are sometimes tied to a planet and sometimes not. (TODO find a more generic way to define how entities are tied or linked to a planet, currently this is defined in the colonyInfoDB. maybe check for an orbitDB, then check the distance to the parent?)
@@ -33,3 +33,13 @@ it has a ComponentInfoDB which holds data that is simular across all Component D
 It contains a number of XxxAtbDB or ComponentAttributeDB.
 it is created by the user when designed in the UI.
 its type is defined via a ComponentTemplateSD. see "Component Definitions":https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Component-Definitions-and-the-JsonParser.
+
+*Adding a Component to a Parent Entity:*
+Components can be added to ships or colonies by using the EntityManipulation.AddComponentToEntity(parentEntity, componentEntity) function. 
+the function will check to see if the parentEntity and componentEntities are valid: 
+parentEntity must have a ComponentInstancesDB
+componentEntity must have a ComponentInfoDB if it's a design or a ComponentInstanceInfoDB if it's an instance. 
+*note* 
+check the AttributeToAbilityMap to see if the component's attributes are listed. 
+check the ReCalcProcessor to see if the parents abilities are listed.
+some abilities are still sitting in ShipInfoDB or ColonyInfoDB, these need to be moved into the ReCalcProcessor and changes made to make them more generic. 
