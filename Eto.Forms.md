@@ -114,20 +114,18 @@ to get the key or the value:
 
 It uses two dictionaries to keep track of the kvp to index relationship, so while it's fairly quick to lookup it's probably not particularly memory efficient. 
 
-bind it to a combobox in the xeto.cs like this:
+bind it to a combobox in the constructor of the xeto.cs like this:
 
     myComboBox.BindDataContext(c => c.DataStore, (DictionaryVM<Guid, string> m) => m.DisplayList);
     myComboBox.SelectedIndexBinding.BindDataContext((DictionaryVM<Guid, string> m) => m.SelectedIndex);
 
 note that the above does not need to know what the viewmodel/datacontext type is. 
 
-set the datacontext either in the exto.cs:
+set the datacontext preferably in the in the xaml:
+`<ComboBox ID="myComboBox" DataContext="{Binding myDictionaryVM}" />  
       
-    myComboBox.DataContext = viewModel.myDictionaryVM;
-Or in the xaml:
-    
-    <ComboBox ID="myComboBox" DataContext="{Binding myDictionaryVM}" />  
-
+Or in the behindcode exto.cs : 
+`myComboBox.DataContext = viewModel.myDictionaryVM;
 
 you can then do fancy stuff in the viewmodel like listening for the myDictionaryVM.SelectionChangedEvent which will give you what the index was, and what it is now. 
 you can use the SelectedKey property to get the object at the currently selected index, or the SelectedValue for the current value. 
@@ -137,3 +135,9 @@ you can use the SelectedKey property to get the object at the currently selected
 ##I'm getting an InvalidCastException "Object must implment IConvertable"  
 yeah this is an annoying one, I'm going to start adding things to this list as I come across them:
 * ComboBox is binding datastore instead of datacontext  ie `<ComboBox ID="myComboBox" DataStore="{Binding myDictionaryVM}" />`
+
+##I've bound the DataContext in the xeto, but nothing is showing up!
+Check your viewmodel, bindings need to be made to properties with a public getter *not* a field. ie:  
+`public DictionaryVM<object, string> myDictionaryVM {get;} = new DictionaryVM<object,string>(Displaymode.Value);   //this is good`  
+`public DictionaryVM<object, string> myDictionaryVM; //this wont work.`  
+ 
