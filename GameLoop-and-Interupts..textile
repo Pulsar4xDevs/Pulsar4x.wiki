@@ -1,3 +1,5 @@
+#This page could use some formating love. 
+
 the gameloop has several parts to it.
 
 The primary loop, TimeLoop.cs https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/TimeLoop.cs
