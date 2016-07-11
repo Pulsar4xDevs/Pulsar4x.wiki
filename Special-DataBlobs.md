@@ -1,0 +1,20 @@
+#Special DataBlobs
+
+##BaseDB  
+This is the base Datablob, all other datablobs inherit from this.
+
+- Is an abstract class ( so it must be inherited from, it can't be used itself)  
+- Implements the ICloneable interface (all inherited classes must have a Clone() method)
+- Stores the OwningEntity this is the entity that the contains the instantiated datablob
+  
+##TreeHierarchyDB
+This datablob allows a tree like structure of entites for a datablob.
+
+- Is an abstract class (so other DBs inherit from this. one good example is the OrbitDB.) 
+- Stores reference to Entity`.Parent` (next Entity up the tree)
+- Stores reference to BaseDB`.ParentDB` (next Datablob up the tree, ie: `orbitDB.ParentDB().OwningEntity()` is the same as `orbitDB.Parent()`)
+- Stores reference to Entity`.Root` this is the root entity of the tree
+- Stores reference to TreeHierarchyDB`.RootDB`
+- Stores List<Entity>`Children` returns a list of children entites
+- Stores List<TreeHierarchyDB>`ChildrenDBs` returns a list of children of the same type as this inherited instantiated type
+- Method `SetParent(Entity parent)` sets the parent entity
