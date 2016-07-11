@@ -14,7 +14,7 @@ This datablob allows a tree like structure of entites for a datablob.
 - Stores reference to Entity`.Parent` (next Entity up the tree)
 - Stores reference to BaseDB`.ParentDB` (next Datablob up the tree, ie: `orbitDB.ParentDB().OwningEntity()` is the same as `orbitDB.Parent()`)
 - Stores reference to Entity`.Root` this is the root entity of the tree
-- Stores reference to TreeHierarchyDB`.RootDB`
+- Stores reference to TreeHierarchyDB`.RootDB` this returns the root entity's datablob that is the same inhereted type as this one, ie orbitDB.Root will return an orbitDB. 
 - Stores List<Entity>`Children` returns a list of children entites
 - Stores List<TreeHierarchyDB>`ChildrenDBs` returns a list of children of the same type as this inherited instantiated type
 - Method `SetParent(Entity parent)` sets the parent entity
