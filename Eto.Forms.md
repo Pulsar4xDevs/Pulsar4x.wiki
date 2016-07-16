@@ -143,5 +143,7 @@ Check your viewmodel, bindings need to be made to properties with a public gette
 `public DictionaryVM<object, string> myDictionaryVM; //this wont work.`  
 
 ##InvalidOperationException Additional information: Binding must be attached to a control  
-Check your xeto.cs constructor makes the call to XamlReader.Load(this); *before* binding controls
+Check your xeto.cs constructor makes the call to `XamlReader.Load(this);` *before* binding controls
  
+##Null reference exception on the `XamlReader.Load(this);` line:
+check your namespace. the namespace *must* be the same as your directory hierarchy. 
