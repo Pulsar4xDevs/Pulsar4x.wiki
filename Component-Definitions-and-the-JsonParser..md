@@ -3,6 +3,8 @@ quick dirty info on creating components and the Json Parsing.
 ***
 ! Note stuff may change, consider this info blutacked and written in pencil only !
 don't go making a whole bunch of components without expecting to have to modify them later. 
+
+this is currently a little out of date, some minor things have changed or been renamed. se5a will get around to updating this soon... he promises... 
 ***
 The parser uses NCalc http://ncalc.codeplex.com/
 allong with the default built in functions found here: 
@@ -82,13 +84,14 @@ As of this writing there are:
 - [CreditCost]
 - [GuidDict] This is a special one used to get a dictionary for the DataBlobArgs() function
 
-### Tech Formula ###
+### ComponentSD Formula ###
 As well as the built in ones found here:
 http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 We also have:
-- Ability(int index)
+- Ability(int index) this returns the ability at the given index
 - TechData(Guid techGuid)
 - DataBlobArgs() this will return a list<object> filled with each of the parameters fed it. used in an AbilitySD that has the DataBlobType set.
+- GuidString(Guid someGuid) this will return a guid, used in conjunction with DataBlobArgs when a guid needs to be passed as an argument for datablob creation. 
 
 
 ### Component Json Example: Engine ###
