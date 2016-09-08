@@ -1,4 +1,5 @@
 #This page could use some formating love. 
+#Recently, the SystemSubpulses has been renamed to ManagerSubPulse and moved to the EntityManager. this page needs updating for that change.
 
 the gameloop has several parts to it.
 
