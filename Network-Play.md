@@ -2,11 +2,11 @@ This is mostly hypothetical, some experiments have been done many months ago bef
 
 This is how I see it working:
 ##Some Rules:
-*Don't trust the client
-*Don't send the client more information than what the player should legally have access to (harder than it sounds)
-*Don't send information that the client can figure out by processing on it's own end. (some of us don't have unlimited T1 pipes)
+* Don't trust the client
+* Don't send the client more information than what the player should legally have access to (harder than it sounds)
+* Don't send information that the client can figure out by processing on it's own end. (some of us don't have unlimited T1 pipes)
 
-there is experimantal code in https://github.com/Pulsar4xDevs/Pulsar4x/tree/ECS-Comms
+There is experimental code in https://github.com/Pulsar4xDevs/Pulsar4x/tree/ECS-Comms
 However this is very old code before the move to eto.forms. much of the generic network code had been done in that branch though, which could be re-used when the issue is re-visited. 
 
 The idea was a player would log onto the server using the faction ID and password, 
