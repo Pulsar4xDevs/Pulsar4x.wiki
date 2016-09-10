@@ -1,5 +1,5 @@
 Pulsar has several different entity types, and a number of subtypes. 
-entities are defined by what datablobs they have.
+entities are defined by what datablobs they have. (all entities are `Type` `Entity`, there is no differentiation code typewise, the only differentiation is the types of datablobs they contain.
 
 *SystemBody Entities*:
 These are Stars, Planets, Asteroids, etc etc. 
