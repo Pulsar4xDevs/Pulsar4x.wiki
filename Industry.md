@@ -2,13 +2,9 @@
 
 
 ##Datablobs:
-CargoStorageAbilityDB
-CargoDB
-IndustryAbilityDB
-IndustryDB
+`CargoStorageAtbDB` This defines a components storage amount and type. 
 
-FuelStorageAbilityDB (Defunct?) 
-
+`CargoStorageDB` This defined an ship or colony entities total storage. (gets calculated when a component with the CargoStorageAtbDB gets added to the entity)
 
 
 
