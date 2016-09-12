@@ -164,6 +164,9 @@ The EntityManager.ManagerSubpulses has an threadsafe* event handler you can subs
 This should happen whenever any data gets changed via normal processing.  
 *This is threadsafe, i.e. it will marshal the event to the UI thread if there is a UI thread. (Normally the event would be fired on the thread that invoked it)
 
+You can access an entites managers managersubpulse this way:
+`myEntity.Manager.ManagerSubpulses.SystemDateChangedEvent += OnDateChange;`
+
 More complex handling of triggering an update still has to be sorted out: https://github.com/Pulsar4xDevs/Pulsar4x/issues/177
 
 
