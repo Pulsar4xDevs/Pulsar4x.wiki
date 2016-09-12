@@ -179,7 +179,9 @@ yeah this is an annoying one, I'm going to start adding things to this list as I
 Check your viewmodel, bindings need to be made to properties with a public getter *not* a field. ie:  
 `public DictionaryVM<object, string> myDictionaryVM {get;} = new DictionaryVM<object,string>(Displaymode.Value);   //this is good`  
 
-`public DictionaryVM<object, string> myDictionaryVM; //this wont work.`  
+`public DictionaryVM<object, string> myDictionaryVM; //this won't work.`  
+
+Is it an datagrid cell? those don't update on propertychanged yet. you'll have to tell the datagrid to reload the row (or rows).
 
 ##InvalidOperationException Additional information: Binding must be attached to a control  
 Check your xeto.cs constructor makes the call to `XamlReader.Load(this);` *before* binding controls
