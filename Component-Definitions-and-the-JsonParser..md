@@ -222,4 +222,14 @@ We also have:
       "AbilityDataBlobType": "Pulsar4X.ECSLib.SensorSignatureDB"
     }
     ]
-            
+  
+
+## ComponentTemplateSD is made up of a list of ComponentTemplateAbilitySD:
+This describes a ship components attributes and sets formulas and guihints to define whether an ability is player adjustable and/or/if it derives it's values from other abilities or tech. 
+## StaticToDesign factory:
+This Takes a ComponentTemplateSD, factionTechDB, and the StaticDataStore, and builds  a ComponentDesignDB and ComponentAbilityDesignDBs
+doing so it creates a ChanedExpression parser for each formula in the ComponentTemplateSD and ComponentTemplateAbilitySD The Gui will take this, allow teh user to input values where defined, re-calculating the formula and returning the ComponentDesignDB back to the lib, passing it to:
+## DesignToDesignEntity factory:
+Takes the ComponentDesignDB, builds ability Datablobs and adds them to an Entity, creating a Component Entity of that type of component. it also creates a TechSD* and adds it to the factions ResserchableTechs dictionary. 
+
+*Arguably SDs should not be created in the middle of the game, however this SD does not go into the static datastore, only into the faction's TechDB. we could create another DB for this, however it'd be an almost exact mirror of the SD, so it seems a little pointless...
