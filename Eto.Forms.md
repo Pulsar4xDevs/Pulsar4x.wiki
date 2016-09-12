@@ -76,14 +76,41 @@ this works well when you have a parent view with child views. the parent viewmod
 
 
 sometimes you have to handle the viewmodel as a specific type in the xeto.cs though. 
-the easiest way is to have the xeto.cs constructor take the viewmodel as a parameter, or to to have a public method which takes the viewmodel and sets the datacontext:
+The easiest way is to have the xeto.cs constructor take the viewmodel as a parameter, or to to have a public method which takes the viewmodel and sets the datacontext:
 
     public void SetViewmodel(FooVM viewmodel)
     { DataContext = viewmodel; }
 
 doing this may be necessary if you've got a StackLayout that is going to hold a number of custom views.  
 
-it *is* possible to cast the datacontext to a type and use that, though I was unable to reliably do this on the DataContextChanged event. 
+It *is* possible to cast the datacontext to the VM type, and check for the DataContextChanged:
+this has become my preferred way of handling needing to access the VM from the 'behind code' 
+```
+    public class CargoStorageView : Scrollable
+    {
+        StackLayout CargoTypes;
+        public CargoStorageView()
+        {
+            XamlReader.Load(this);
+            DataContextChanged += CargoStorageView_DataContextChanged;
+        }
+
+        private void CargoStorageView_DataContextChanged(object sender, EventArgs e)
+        {
+            if (DataContext is CargoStorageVM)
+            {
+                CargoTypes.Items.Clear();
+                CargoStorageVM dc = (CargoStorageVM)DataContext;
+                foreach (var item in dc.CargoStore)
+                {
+                    CargoTypeStoreView typesView = new CargoTypeStoreView();
+                    typesView.DataContext = item;
+                    CargoTypes.Items.Add(typesView);
+                }
+            }
+        }
+    }
+```
 
 ##Other Differences:
 ###Control referencing:
@@ -131,6 +158,15 @@ you can then do fancy stuff in the viewmodel like listening for the myDictionary
 you can use the SelectedKey property to get the object at the currently selected index, or the SelectedValue for the current value. 
 
 
+#Updating the viewmodel when the model(ie datablobs) change:
+##ManagerSubpulse Datechange:
+The EntityManager.ManagerSubpulses has an threadsafe* event handler you can subscribe to which will fire when the managersubpulse changes the date for entities under its control (ie the date within the system).   
+This should happen whenever any data gets changed via normal processing.  
+*This is threadsafe, i.e. it will marshal the event to the UI thread if there is a UI thread. (Normally the event would be fired on the thread that invoked it)
+
+More complex handling of triggering an update still has to be sorted out: https://github.com/Pulsar4xDevs/Pulsar4x/issues/177
+
+
 #Help!
 ##I'm getting an InvalidCastException "Object must implment IConvertable"  
 yeah this is an annoying one, I'm going to start adding things to this list as I come across them:
@@ -147,3 +183,4 @@ Check your xeto.cs constructor makes the call to `XamlReader.Load(this);` *befor
  
 ##Null reference exception on the `XamlReader.Load(this);` line:
 check your namespace. the namespace *must* be the same as your directory hierarchy. 
+also, VS doesn't handle renaming xeto classes well, you may have to manually edit the .csproj file to get everything looking right. double check spelling!
