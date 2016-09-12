@@ -181,7 +181,13 @@ Check your viewmodel, bindings need to be made to properties with a public gette
 
 `public DictionaryVM<object, string> myDictionaryVM; //this won't work.`  
 
+
+##I've bound the DataContext in the xeto, it shows, but doesn't refresh:
 Is it an datagrid cell? those don't update on propertychanged yet. you'll have to tell the datagrid to reload the row (or rows).
+
+double check your viewmodel is implementing INoifyPropertyChanged (or inherits from something that does)
+
+double check that you're making a call to `OnPropertyChanged();` in the property setter, if you're not doing it in the property setter, then you can do `OnPropertyChanged(nameof(PropertyName));`  
 
 ##InvalidOperationException Additional information: Binding must be attached to a control  
 Check your xeto.cs constructor makes the call to `XamlReader.Load(this);` *before* binding controls
