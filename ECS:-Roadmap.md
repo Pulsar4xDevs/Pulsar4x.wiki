@@ -1,4 +1,6 @@
 #ECS: Roadmap#
+##This whole page is kinda out of date.  
+goals have changed somewhat and the focus has turned to getting ships moving and shooting first, since that's a bit more fun as a playable release, this page needs updating, for now chat in irc is best. 
 
 This is a rough roadmap for the ECS re-write. It is really here to give us some short term goals and help define where/when we should release. In addition following this should help us get to a playable state and hopefully stay there. this should be a rough guide only.
 
