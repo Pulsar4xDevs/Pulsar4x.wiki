@@ -12,8 +12,10 @@ Click on the planets and look at "Mean Orbital Elements (J2000)" section for cre
 and also the atmosphere section for atmo gasses.
 http://nssdc.gsfc.nasa.gov/planetary/factsheet/
 
+I'm unsure what was used as a base for the current system gen, but somone recently pointed this out to me, which could be usefull for future reference. 
+http://sol.trisen.com/downloads/wg.pdf
 
-Usefull videos on MVVM:   
+#Usefull videos on MVVM:   
 Good overview and a little more history/basics:  
 https://www.youtube.com/watch?v=z5t90kvagTw  
 longer but a good practical step by step, and a bit more detailed:    
