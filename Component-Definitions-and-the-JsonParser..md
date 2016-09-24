@@ -76,7 +76,9 @@ https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-ShipComponents/Pulsar4X/Pulsar
 ### ComponentSD Parameters: ###
 
 As of this writing there are:
-- [Size]    
+- ~~[Size]~~ (renamed to [Mass])
+- [Mass]
+- [Volume]    
 - [Crew]
 - [HTK]
 - [ResearchCost]
@@ -92,7 +94,7 @@ We also have:
 - TechData(Guid techGuid)
 - DataBlobArgs() this will return a list<object> filled with each of the parameters fed it. used in an AbilitySD that has the DataBlobType set.
 - GuidString(Guid someGuid) this will return a guid, used in conjunction with DataBlobArgs when a guid needs to be passed as an argument for datablob creation. 
-
+- EnumDict(EnumType) this is used in conjunction with the dictionary. 
 
 ### Component Json Example: Engine ###
     "Name": "Engine",
