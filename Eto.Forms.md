@@ -181,6 +181,7 @@ Check your viewmodel, bindings need to be made to properties with a public gette
 `public DictionaryVM<object, string> myDictionaryVM {get;} = new DictionaryVM<object,string>(Displaymode.Value);   //this is good`  
 
 `public DictionaryVM<object, string> myDictionaryVM; //this won't work.`  
+The number of times I've made this mistake, and wasted soooo much time trying to figure out what was wrong...
 
 
 ##I've bound the DataContext in the xeto, it shows, but doesn't refresh:
