@@ -173,7 +173,8 @@ More complex handling of triggering an update still has to be sorted out: https:
 #Help!
 ##I'm getting an InvalidCastException "Object must implment IConvertable"  
 yeah this is an annoying one, I'm going to start adding things to this list as I come across them:
-* ComboBox is binding datastore instead of datacontext  ie `<ComboBox ID="myComboBox" DataStore="{Binding myDictionaryVM}" />`
+* ComboBox is binding datastore instead of datacontext, if this is the case it'll normaly throw where the datacontext is set. ie `<ComboBox ID="myComboBox" DataStore="{Binding myDictionaryVM}" />` is incorrect if you're binding to a POCO and setting the binding in the constructor. it should be: `<ComboBox ID="myComboBox" DataContext="{Binding myDictionaryVM}" />`
+if you're binding it directly to a list or ObservibleCollection, then use DataStore. 
 
 ##I've bound the DataContext in the xeto, but nothing is showing up!
 Check your viewmodel, bindings need to be made to properties with a public getter *not* a field. ie:  
