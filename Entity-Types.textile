@@ -43,3 +43,6 @@ componentEntity must have a ComponentInfoDB if it's a design or a ComponentInsta
 check the AttributeToAbilityMap to see if the component's attributes are listed. 
 check the ReCalcProcessor to see if the parents abilities are listed.
 some abilities are still sitting in ShipInfoDB or ColonyInfoDB, these need to be moved into the ReCalcProcessor and changes made to make them more generic. 
+
+Here's a picture of how a Parent entity looks like:
+!https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/doc/entityflowchart.jpg!
