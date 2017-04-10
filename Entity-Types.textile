@@ -1,6 +1,12 @@
 Pulsar has several different entity types, and a number of subtypes. 
 entities are defined by what datablobs they have. (all entities are `Type` `Entity`, there is no differentiation code typewise, the only differentiation is the types of datablobs they contain.
 
+In ECS, entities are just a list of datablobs(ecs components), so a ship might have a movement datablob and a planet might have an orbit datablob. the processors(ecs systems) then work on each entity that has the datablob for it's type, i.e. the shipmove processor works on any entity that has a movement datablob, and the orbit processor works on any entity that has an orbit datablob. 
+
+Pulsar4x has the added complexity that ships are made up of components which are player defined (you design the components in game) the component types are defined in the json mod files, ie an engine has move, fuel use, and how the player can manipulate those during component design. etc. etc. 
+so we've got ship entities which has ship component entities, almost a two tiered ECS type thing going on, this is made even more complex by changes to the component entities affecting the parent entity during gameplay, ie cargo added and removed from the cargostorage component entity will add or remove mass to the parent ship entity.  
+In the code this is handled by having a datablob which lists the component entities, then having a procesor which updates/adds/removes the parent ship entity's datablobs depending on what datablobs the component entities have.  
+
 *SystemBody Entities*:
 These are Stars, Planets, Asteroids, etc etc. 
 
