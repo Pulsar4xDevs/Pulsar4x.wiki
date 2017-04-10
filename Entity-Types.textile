@@ -6,7 +6,8 @@ In ECS, entities are just a list of datablobs(ecs components), so a ship might h
 Pulsar4x has the added complexity that ships are made up of components which are player defined (you design the components in game) the component types are defined in the json mod files, ie an engine has move, fuel use, and how the player can manipulate those during component design. etc. etc. 
 so we've got ship entities which has ship component entities, almost a two tiered ECS type thing going on, this is made even more complex by changes to the component entities affecting the parent entity during gameplay, ie cargo added and removed from the cargostorage component entity will add or remove mass to the parent ship entity.  
 In the code this is handled by having a datablob which lists the component entities, then having a procesor which updates/adds/removes the parent ship entity's datablobs depending on what datablobs the component entities have. 
-see also: [Component Definitions and the JsonParser](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Component-Definitions-and-the-JsonParser.) 
+see also:  
+[[Component Definitions and the JsonParser|https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Component-Definitions-and-the-JsonParser]]
 
 *SystemBody Entities*:
 These are Stars, Planets, Asteroids, etc etc. 
