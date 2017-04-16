@@ -32,8 +32,24 @@ If messages get constantly added to the InQueue faster than the ECSLib can proce
 Currently the viewmodels read data directly off datablobs, I'm tempted to end that completely and only let it read data handed to it via the messagepump - which could make the outgoing message queue somewhat memory heavy, but we'd have to do something along similar lines for a network client anyway. this would also likely increase memory usage, as we'd have the same data stored in the ECSLib and also in the Viewmodel. We'd also have to be careful to only send/store data in the outqueue that the UI is interested in knowing about. 
 
 
+Orders:
 
+Order objects inherit from a base order class. many processors will need to have a public class which inherits from the base class for their specific order.
+the base order class has an OrderableProcessor field 
 
+Order Processors will need to implement the OrderableProcessor Interface. this allows any Processor that implements the interface to receive an order via the ProcessOrder(Game, Order) method.  
+
+An order object is created in the UI (an object which inherits from the base order class).
+Gets passed to the messagepump and enqueued in the MessagesInQueue.
+Timeloop dequeues and Routes orders from the messagepump.MessagesInQueue to thier respective entityManger.OrdersQueue
+ManagerSubPulse Dequeues messages from the entityManager.OrderQueue and enqueues them into their respective Entity orderableDB.OrderQueue. 
+(sounds roundabout but doing it this way should reduce threading problems and odd race conditions) 
+
+OrdersProcessor processes all entities that have the OrderableDB in the manager by calling:
+Order nextOrder = orderDB.queue.Dequeue()
+nextOrder.ProcessorName.ProcessOrder(game, entity)
+
+problem with this implementation is that the OrderableProcessor needs to be a full class instead of being static. so it'll need to be created by the UI when the ui creates the order. not sure I like this. 
  
 
 
