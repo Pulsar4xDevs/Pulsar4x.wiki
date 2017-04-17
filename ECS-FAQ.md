@@ -36,9 +36,9 @@ That depends on what the entity does and where it operates:
 #What About DataBlobs?#
 A list of DataBlobs makes up an entity.  
 A DataBlob is a collection of data that will change during the game.  
-A DataBlob cannot reference another DataBlob.  
-A DataBlob can reference an Entity, a list, or dictionary of Entities.  
-A DataBlob can reference an StaticData object, a list, or dictionary of StaticData objects.  
+A DataBlob cannot store another DataBlob.  
+A DataBlob can store a reference to an Entity, a list, or dictionary of Entities.  
+A DataBlob can store a reference to a StaticData object, a list, or dictionary of StaticData objects.  
 A DataBlob should not normally contain logic functions and methods.  
 Is normally created by a factory when creating an entity.
 
