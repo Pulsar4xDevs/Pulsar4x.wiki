@@ -2,6 +2,10 @@
 #Programing # Architecture:
 A very good book on archtectural paterns, highly recomended: 
 http://gameprogrammingpatterns.com/contents.html
+This guy explains different patterns quite well: https://www.youtube.com/channel/UCbF-4yQQAWw-UnuCd2Azfz
+I also reccomend these specific vidieos of his: 
+Minimum Viable Product: https://www.youtube.com/watch?v=s87Hj5PAj-4
+a Refactoring technique: https://www.youtube.com/watch?v=ED8uijgc_Ak&t=92s
 
 # Orbits etc links:
 https://en.wikipedia.org/wiki/Kepler_orbit
