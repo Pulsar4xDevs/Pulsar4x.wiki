@@ -2,32 +2,31 @@ quick dirty info on creating components and the Json Parsing.
 
 ***
 ! Note stuff may change, consider this info blutacked and written in pencil only !
-don't go making a whole bunch of components without expecting to have to modify them later. 
+don't go making a whole bunch of components without expecting to have to modify them later.
 
-this is currently a little out of date, some minor things have changed or been renamed. se5a will get around to updating this soon... he promises... 
+this is currently a little out of date, some minor things have changed or been renamed. se5a will get around to updating this soon... he promises...
 ***
 The parser uses NCalc http://ncalc.codeplex.com/
-allong with the default built in functions found here: 
+allong with the default built in functions found here:
 http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
 There are also some custom ones created for use in Pulsar Json files.
 
-## TechSD ##
+## TechSD 
 TechSD is fairly straightforward and simple.
-The class for this is located here: https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-ShipComponents/Pulsar4X/Pulsar4X.ECSLib/StaticData/TechSD.cs
-*Note: this location will change once this branch gets merged, if the link does not work, please either update it or alert someone who can update it.
+The class for this is located here: https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/StaticData/TechSD.cs
 
-### Tech Formula Fields: ###
+### Tech Formula Fields:
 - DataFormula  
 - CostFormula      
 
-### Tech Parameters: ###
+### Tech Parameters:
 Currently there is only one:
 - [Level]    
 Returns the Level that a faction currently has researched to for this Tech:
     factionTechs.LevelforTech(tech));   
 
-### Tech Formula ###
+### Tech Formula
 Currently there are only the built in formula found here:
 http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
@@ -43,7 +42,7 @@ http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
         },
     "CostFormula": "[Level] * 1"
 
-### Tech C# Example ###
+### Tech C# Example
     TechSD enginePowerModMax = new TechSD();
     enginePowerModMax.ID = new Guid("b8ef73c7-2ef0-445e-8461-1e0508958a0e");
     enginePowerModMax.MaxLevel = 7;
@@ -54,15 +53,15 @@ http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
     enginePowerModMax.CostFormula = "[Level] * 1";
     enginePowerModMax.Requirements = new JDictionary<Guid, int>();
 
-## ComponentSD ##
+### ComponentSD
 These define both Ship components, and Installations.
 The core of the game engine sees ShipComponents and Installations as the same type of object,
 they are both Entitys which are made up of DataBlobs that define their abilities.
 They are made up of a ComponentSD which contains a list of ComponentAbilitySD
 
-Class can be found here: 
-https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-ShipComponents/Pulsar4X/Pulsar4X.ECSLib/StaticData/ComponentSD.cs
-*Note: this location will change once this branch gets merged, if the link does not work, please either update it or alert someone who can update it.
+Class can be found here:
+https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/StaticData/ComponentSD.cs
+
 
 ### ComponentSD Formula Fields: ###
 
@@ -72,7 +71,7 @@ https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-ShipComponents/Pulsar4X/Pulsar
 - MineralCostFormula This is actually an Dictionary<Guid,String>    
 - ResearchCostFormula    
 - CreditCostFormula    
-  
+
 ### ComponentSD Parameters: ###
 
 As of this writing there are:
@@ -93,8 +92,8 @@ We also have:
 - Ability(int index) this returns the ability at the given index
 - TechData(Guid techGuid)
 - DataBlobArgs() this will return a list<object> filled with each of the parameters fed it. used in an AbilitySD that has the DataBlobType set.
-- GuidString(Guid someGuid) this will return a guid, used in conjunction with DataBlobArgs when a guid needs to be passed as an argument for datablob creation. 
-- EnumDict(EnumType) this is used in conjunction with the dictionary. 
+- GuidString(Guid someGuid) this will return a guid, used in conjunction with DataBlobArgs when a guid needs to be passed as an argument for datablob creation.
+- EnumDict(EnumType) this is used in conjunction with the dictionary.
 
 ### Component Json Example: Engine ###
     "Name": "Engine",
@@ -224,14 +223,14 @@ We also have:
       "AbilityDataBlobType": "Pulsar4X.ECSLib.SensorSignatureDB"
     }
     ]
-  
+
 
 ## ComponentTemplateSD is made up of a list of ComponentTemplateAbilitySD:
-This describes a ship components attributes and sets formulas and guihints to define whether an ability is player adjustable and/or/if it derives it's values from other abilities or tech. 
+This describes a ship components attributes and sets formulas and guihints to define whether an ability is player adjustable and/or/if it derives it's values from other abilities or tech.
 ## StaticToDesign factory:
 This Takes a ComponentTemplateSD, factionTechDB, and the StaticDataStore, and builds  a ComponentDesignDB and ComponentAbilityDesignDBs
 doing so it creates a ChanedExpression parser for each formula in the ComponentTemplateSD and ComponentTemplateAbilitySD The Gui will take this, allow teh user to input values where defined, re-calculating the formula and returning the ComponentDesignDB back to the lib, passing it to:
 ## DesignToDesignEntity factory:
-Takes the ComponentDesignDB, builds ability Datablobs and adds them to an Entity, creating a Component Entity of that type of component. it also creates a TechSD* and adds it to the factions ResserchableTechs dictionary. 
+Takes the ComponentDesignDB, builds ability Datablobs and adds them to an Entity, creating a Component Entity of that type of component. it also creates a TechSD* and adds it to the factions ResserchableTechs dictionary.
 
 *Arguably SDs should not be created in the middle of the game, however this SD does not go into the static datastore, only into the faction's TechDB. we could create another DB for this, however it'd be an almost exact mirror of the SD, so it seems a little pointless...

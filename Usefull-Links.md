@@ -1,12 +1,15 @@
 
-#Programing # Architecture:
-A very good book on archtectural paterns, highly recomended: 
-http://gameprogrammingpatterns.com/contents.html
-This guy explains different patterns quite well: https://www.youtube.com/channel/UCbF-4yQQAWw-UnuCd2Azfzg/featured
-I also recommend these specific videos of his: 
-Minimum Viable Product: https://www.youtube.com/watch?v=s87Hj5PAj-4
-a Refactoring technique: https://www.youtube.com/watch?v=ED8uijgc_Ak&t=92s  
-this is an interesting video on Data Oriented Design for game engines: 
+
+# Programing Architecture:
+A very good book on archtectural paterns, highly recomended:
+http://gameprogrammingpatterns.com/contents.html  
+
+This guy explains different patterns quite well: https://www.youtube.com/channel/UCbF-4yQQAWw-UnuCd2Azfzg/featured  
+I also recommend these specific videos of his:  
+Minimum Viable Product: https://www.youtube.com/watch?v=s87Hj5PAj-4  
+a Refactoring technique: https://www.youtube.com/watch?v=ED8uijgc_Ak&t=92s    
+
+This is an interesting video on Data Oriented Design for game engines:
 https://www.youtube.com/watch?v=16ZF9XqkfRY
 
 # Orbits etc links:
@@ -21,13 +24,13 @@ http://nssdc.gsfc.nasa.gov/planetary/factsheet/
 I'm unsure what was used as a base for the current system gen, but somone recently pointed this out to me, which could be usefull for future reference. 
 http://sol.trisen.com/downloads/wg.pdf
 
-#Usefull videos on MVVM:   
+# Usefull videos on MVVM:   
 Good overview and a little more history/basics:  
 https://www.youtube.com/watch?v=z5t90kvagTw  
 longer but a good practical step by step, and a bit more detailed:    
 https://www.youtube.com/watch?v=q-yho2LfQ0Q  
 this is a fairly good written doc on MVVM in WPF:
-https://msdn.microsoft.com/en-us/magazine/dd419663.aspx
+https://msdn.microsoft.com/en-us/magazine/dd419663.aspx  
 
 This is a usefull article on using SynchronizationContext to invoke an event on the main thread from another thread:  
 http://www.codeproject.com/Articles/31971/Understanding-SynchronizationContext-Part-I
