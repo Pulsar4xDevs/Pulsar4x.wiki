@@ -5,7 +5,9 @@ http://gameprogrammingpatterns.com/contents.html
 This guy explains different patterns quite well: https://www.youtube.com/channel/UCbF-4yQQAWw-UnuCd2Azfzg/featured
 I also recommend these specific videos of his: 
 Minimum Viable Product: https://www.youtube.com/watch?v=s87Hj5PAj-4
-a Refactoring technique: https://www.youtube.com/watch?v=ED8uijgc_Ak&t=92s
+a Refactoring technique: https://www.youtube.com/watch?v=ED8uijgc_Ak&t=92s  
+this is an interesting video on Data Oriented Design for game engines: 
+https://www.youtube.com/watch?v=16ZF9XqkfRY
 
 # Orbits etc links:
 https://en.wikipedia.org/wiki/Kepler_orbit
