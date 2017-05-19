@@ -1,35 +1,82 @@
-#ECS: Roadmap#
-##This whole page is kinda out of date.  
-goals have changed somewhat and the focus has turned to getting ships moving and shooting first, since that's a bit more fun as a playable release, this page needs updating, for now chat in irc is best. 
+# ECS: Roadmap
+
 
 This is a rough roadmap for the ECS re-write. It is really here to give us some short term goals and help define where/when we should release. In addition following this should help us get to a playable state and hopefully stay there. this should be a rough guide only.
 
-Also this roadmap doesn't take into account the UI. as a general rule a minimal UI should be present for each feature. Developers are discouraged from developing UI that doesn't work due to missing features in the engine.
+Some Phases/Tasks can/will be done in parrellel.
 
-Ideally each release shouldn't take more then a month or so to complete.
+## Prelim: Architecture Rework
+Currently, the communication between UI and ECSLib is problimatic and has been for some time. see github issues for more info.
+Current thought is a message pump should solve these problems.
+we need to prototype a messagepump and implement enough to test how well it will work and how much of an extra load it will create when adding new datablob features.
 
-##Phase 1: Industry & Economy##
+### Phase 1: Initial Message Pump interface
+#### Task 1: IncomingMessage Interface
+#### Task 2: OutgoingMessages hooks
+Implement for future goal of multiple clients.
+### Phase 2: Proof of concept Orders
+#### Task 1: orders for at least two datablob features  
+#### Task 2: Write tests for orders.
+### Phase 3: UI elements
+#### Task 1: update UI using OutgoingMessages.
+the system map & a control that uses nested lists/dictionaries of objects.
+#### Task 2: Send Orders and using IncomingMessages.
+### Phase 4: Decide wheather we're happy with the result.
+How much work will it be to implement/convert new datablob fetures?  
+Is it expandable for future internet clients?
+Is it responsive enough?
 
-As the economy is generally simpler then most of the Combat stuff work on the economy should start there.
+## Goal 1: Single System MiniGame
+Because ordering ships around and shooting at *something* is more fun.
+### Phase 1: Clean up UI
+#### Task 1: a generic Entity control
+with tabs? for each datablob feature.
+#### Task 2: Generic datablob feature controls
+task 1 entity control should dynamicaly add the correct controls depending on what datablobs the entity has.
+once enough has been added, remove the colony view control.
+### Phase 2: Movement
+hopefully most of this will have been compleated in the previous goal/phases.
 
-###Release 1###
+### Phase 3: End of live event
+#### Task 1: Asteroid heading for earth
+currently completed.
+#### Task 2: Ship order UI etc to move a ship to asteroid
 
-Goal: Most basic possible construction cycle.
+### Phase 4: Damage and Weapons
+#### Task 1: Damage/destruction to earth colony on asteroid collision.
+#### Task 2: basic ship Weapon
+damage, orders and ui elements.
+#### Task 3: Gameplay:
+player must order the ship to move and shoot down the incoming asteroid to survive.  
 
-* System Generation (done)
-* Factions (minimum possible) (done)
-* Colonies (minimum Possible) 
-* Installations:
-    * Construction factories (needs Industry UI work)
-    * Mines (done)
-    * Refineries (maybe just with a simple reaction for now, to prototype, expand on it later as needed) (needs Industry UI work)
-* Constructions Cycle. it should be possible to build new factories, mines and Refineries using refined minerials. you should also be able to Mine minerals and Refine minerals. i.e. the process should be self sustaining. (needs Industry UI work)
-* GameTick and UI refresh update. 
 
-###Release 2###
+## Goal 2: Industry and Economy
+
+### Phase 2: Construction
+#### Task 1: Industry Components capable of building ships.
+#### Task 2: UI and Orders for Task 1.
+#### Task 3: Gameplay:
+Increase number of ELE asteroids, create some default designs to build, player will need to build the right number of the right types of ships to survive.
+
+### Phase 1: Component and Ship design
+#### Task 1: Component Construction
+mostly ui cleanup/improvements. the ECSLib side *should* be solid enough to use as is currently written.
+#### Task 2: Ship Design:
+some ECSLib side may have to be improved for this. but mostly UI side.
+#### Task 3: Gameplay:
+Player must now design the right types of ships to survive.
+### Phase 3: Explotation and Cargo transfer.  
+#### Task 1: System Body Scanning.
+
+### Phase 4: Fog of war and Sensors.
+player will now have to set up a sensor net and find incoming asteroids to survive.
+
+## Goal 3: Factions, Research and Other System exploitation.
+
+# Future Features (old goal list)
 
 Goal: Expand on construction cycle, add research.
-* Save/Load fixes and full test suite for save/load. 
+
 * Add population to colonies (will require a minimum possible implementation of species I think) (done? work could be done on a species creation ui)
 * Add population growth
 * Add Currency
@@ -70,7 +117,7 @@ Goal: Civilian shipping Cont.
 * Add the ability to Move installations
 * Add Cryo Hold Component and Research
 * Add the ability to move Population
-* Add a view and viewmodel to move cargo between entites, should be just two CargoViews with some extra buttons. CargoView and viewmmodel will need updating to enable selection of a row. 
+* Add a view and viewmodel to move cargo between entites, should be just two CargoViews with some extra buttons. CargoView and viewmmodel will need updating to enable selection of a row.
 * Add ship commanders in a basic fashion.
 * Add Geo Scanners component and Research
 * Starting this release minerals on bodies should be hidden until scanned.
@@ -113,7 +160,7 @@ Goal: Industrial Shipping
 * Add the follow Ship Components:
      * Construction Modules
      * Refinery Modules
-     * Terraforming Module. 
+     * Terraforming Module.
      * Mining Modules (one for solids one for gases maybe?)
      * Tractors
      * Space habs
@@ -125,7 +172,7 @@ Goal: Industrial Shipping
 Goal: Space Stations. This needs some more design work before implementation.
 
 * Add jump gate component (special as it can only be built on s station).
-* Allow the creation of a space station on a specific orbit. 
+* Allow the creation of a space station on a specific orbit.
 * Allow the construction of a station on a jump gate (would get a free gate component?). this would not have an orbit.
 * Add in any related Research.
 
@@ -180,7 +227,7 @@ Prerequisites: Economy Release 5 should be completed before starting on this. Th
 
 ###Release 2###
 
-Goal: More ground Work. Naval Organization. 
+Goal: More ground Work. Naval Organization.
 
 * Allow ships to be formed into task groups/units that can be commanded as a single entity.
 * Setup creation of Command branches with flag offices as commanders and junior offices as staff.
