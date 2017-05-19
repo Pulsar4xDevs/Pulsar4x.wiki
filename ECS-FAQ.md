@@ -54,9 +54,11 @@ Is normally created by a factory when creating an entity.
 There are two cases where you may think this in neccisary:
 ##### A Datablob which is owned by another Entity:
 in this case, you should store the entity, then do entity.GetDataBlob<T>();
-though you can probibly get away with referencing the datablob and tagging it [JsonIgnore], then having a private void Deserialized method which is tagged [OnDeserialized] which can look up the entity datablob and re-reference it after deserialisation.
+though you can probably get away with referencing the datablob and tagging it [JsonIgnore], then having a private void Deserialized method which is tagged [OnDeserialized] which can look up the entity datablob and re-reference it after deserialisation. 
 ##### A Datablob which is not owned by another entity:
 In this case, consider using a regular non datablob OO type object, or better yet, a struct. note that it'll have to serialize.   
+
+Ideally, for an ultra fast processor you want your datablob to be anemic as possible with no references to other objects. 
 
 # What is a StaticData object?
 A StaticData object is a collection of data that does not change during the game.  
@@ -76,3 +78,5 @@ A Processor contains the game logic code and does most the heavy lifting.
 A processor is typically triggered via the `SystemSubPulses.AddSystemInterupt(DateTime nextDateTime, PulseActionEnum action)`
 or `SystemSubPulses.AddEntityInterupt(DateTime nextDateTime, PulseActionEnum action, Entity entity)`
 see: https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts. for more info on those.
+
+Ideally for an ultra fast processor, you want to process an array of same type datablobs which are anemic and without your processor looking up other datablobs. 
