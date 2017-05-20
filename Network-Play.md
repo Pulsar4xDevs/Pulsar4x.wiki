@@ -29,3 +29,4 @@ As of this writing we're attempting to implement a message pump.
 With this setup, the separation between the ecslib and the viewmodels make a good place to insert network code. 
 the client (Viewmodel & Views) would connect to the ecslib, and pull updates via the messagepump. they would send messages too the messagepump to make changes to the faction. 
 We'd probably look copying some of the ecslib processors over to the client so that it can update itself instead of requesting information each tick. (i.e. orbits)
+The previously mentioned problem with data needing to be sanitized will be solved by ensuring datablobs are written so that they only contain data that a faction can legally know. (ie nameDB will no longer contain the names other factions have given the entites)
