@@ -25,6 +25,10 @@ the system map & a control that uses nested lists/dictionaries of objects.
 How much work will it be to implement/convert new datablob fetures?  
 Is it expandable for future internet clients?
 Is it responsive enough?
+### Phase 5: Refactor
+#### Task 1: renaming 
+#### Task 2: removing dead code
+#### Task 3: writing more tests (move tests into respective projects rather than a separate test project?)
 
 ## Goal 1: Single System MiniGame
 Because ordering ships around and shooting at *something* is more fun.
@@ -32,10 +36,10 @@ Because ordering ships around and shooting at *something* is more fun.
 #### Task 1: a generic Entity control
 with tabs? for each datablob feature.
 #### Task 2: Generic datablob feature controls
-task 1 entity control should dynamicaly add the correct controls depending on what datablobs the entity has.
+task 1 entity control should dynamically add the correct controls depending on what datablobs the entity has.
 once enough has been added, remove the colony view control.
 ### Phase 2: Movement
-hopefully most of this will have been compleated in the previous goal/phases.
+hopefully most of this will have been completed in the previous goal/phases.
 
 ### Phase 3: End of live event
 #### Task 1: Asteroid heading for earth
@@ -49,6 +53,7 @@ damage, orders and ui elements.
 #### Task 3: Gameplay:
 player must order the ship to move and shoot down the incoming asteroid to survive.  
 
+#### Phase 5: Refactor.
 
 ## Goal 2: Industry and Economy
 
@@ -65,7 +70,7 @@ mostly ui cleanup/improvements. the ECSLib side *should* be solid enough to use 
 some ECSLib side may have to be improved for this. but mostly UI side.
 #### Task 3: Gameplay:
 Player must now design the right types of ships to survive.
-### Phase 3: Explotation and Cargo transfer.  
+### Phase 3: Exploitation and Cargo transfer.  
 #### Task 1: System Body Scanning.
 
 ### Phase 4: Fog of war and Sensors.
