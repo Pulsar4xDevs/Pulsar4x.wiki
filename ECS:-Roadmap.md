@@ -16,6 +16,8 @@ we need to prototype a messagepump and implement enough to test how well it will
 Implement for future goal of multiple clients.
 ### Phase 2: Proof of concept Orders
 #### Task 1: orders for at least two datablob features  
+Movement and cargo are good ones, since they are interlocked and depend on each other. 
+Maybe a construction order as well, since that has a lot of intricacies (adding, removing, reordering etc)   
 #### Task 2: Write tests for orders.
 ### Phase 3: UI elements
 #### Task 1: update UI using OutgoingMessages.
