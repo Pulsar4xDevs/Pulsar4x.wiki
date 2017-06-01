@@ -10,6 +10,8 @@ Currently, the communication between UI and ECSLib is problimatic and has been f
 Current thought is a message pump should solve these problems.
 we need to prototype a messagepump and implement enough to test how well it will work and how much of an extra load it will create when adding new datablob features.
 
+Other goals for this and continuing architectural rework/refactors is to get to a place where adding new component features does not require editing existing files, but only creating new files (new datablobs, processors, viewmodels, views, and static data componentTemplates.)
+
 ### Phase 1: Initial Message Pump interface
 #### Task 1: IncomingMessage Interface
 #### Task 2: OutgoingMessages hooks
