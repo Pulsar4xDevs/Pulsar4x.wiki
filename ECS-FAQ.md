@@ -80,3 +80,7 @@ or `SystemSubPulses.AddEntityInterupt(DateTime nextDateTime, PulseActionEnum act
 see: https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts. for more info on those.
 
 Ideally for an ultra fast processor, you want to process an array of same type datablobs which are anemic and without your processor looking up other datablobs. 
+
+# Links you might be interested:
+* http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/
+* https://www.youtube.com/watch?v=16ZF9XqkfRY&t=
