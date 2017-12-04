@@ -1,7 +1,7 @@
 
 
 # Programing Architecture:
-A very good book on archtectural paterns, highly recomended:
+A very good book on architectural patterns, highly recommended:
 http://gameprogrammingpatterns.com/contents.html  
 
 This guy explains different patterns quite well: https://www.youtube.com/channel/UCbF-4yQQAWw-UnuCd2Azfzg/featured  
@@ -32,5 +32,11 @@ https://www.youtube.com/watch?v=q-yho2LfQ0Q
 this is a fairly good written doc on MVVM in WPF:
 https://msdn.microsoft.com/en-us/magazine/dd419663.aspx  
 
-This is a usefull article on using SynchronizationContext to invoke an event on the main thread from another thread:  
+This is a useful article on using SynchronizationContext to invoke an event on the main thread from another thread:  
 http://www.codeproject.com/Articles/31971/Understanding-SynchronizationContext-Part-I
+another interesting point on SynchronizationContext (don't try and compare contexts) https://stackoverflow.com/a/16825774
+
+
+Usefull Math links:
+
+https://en.wikipedia.org/wiki/Sigmoid_function
