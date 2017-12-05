@@ -54,3 +54,15 @@ A poor quality detection looks like this:
 Position and movement accuracy is entirely based off the SignalStrength.
 Quality is (will be) used for more detailed information, such as mass, total thrust, component info etc.
 Resolution is also currently unused, but will eventually be used to help differentiate between multiple ships in close proximity, differentiating between components, etc.
+
+Still to do:
+Systems need a list of sensor entities that are made up from a detection, I've sort of got sensor entities being made, but I need to create a system faction entity to store system specific info for that faction. 
+Need to check planets, I don't think they're currently being detected (Sol is getting detected just fine however)
+Need to maybe add a time/history component to sensor entities, some things need to be up to date to the latest detection regardless of strength and quality, and some things need to go with the best quality even if it is older.
+Orbits for example need to be refined over time to get a perfect orbit from a number of poor signals. 
+once this has been gotten we need to no longer try improve the orbit, unless the orbit has changed (which is more than possible if the entity is a ship)  
+Components need to have emissions and need to update the magnitude depending on what they're doing. 
+Planetary details need to be gotten and refined from sensors. resolution and maybe specific wavelengths should come into play here. 
+Tech research areas need to be added. 
+ActiveSensors - this will likely just be linking up an emitter with a receiver and getting the reflected signal. 
+might have to redactor the current code to make this work efficiently though. 
