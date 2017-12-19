@@ -1,19 +1,18 @@
-#How to get from one object to another.
+# How to get from one object to another.
 this is an unfinished page on traversing the datastructure to get the data you need. 
-##Going up:
+## Going up:
 
-BaseDataBlob
-Entity OwningEntity
-
-Entity
-EntityManager Manager
+To get the entity Owned by a specific Datablob: `Entity` `BaseDataBlob.OwningEntity`
+To get an Entity's manager `EntityManager` `Entity.Manager()`
+To get the subpulse: `EntityManager.ManagerSubpulse'
 
 EntityManager 
 Game Game
 
-##Going Down:
+## Going Down:
 
-Game
+`Game.GlobalManager.FindEntityByGuid()`
+`Game.GlobalManager.FindEntityByGuid()`
 
 
 
