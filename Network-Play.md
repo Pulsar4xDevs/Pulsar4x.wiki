@@ -30,3 +30,40 @@ With this setup, the separation between the ecslib and the viewmodels make a goo
 the client (Viewmodel & Views) would connect to the ecslib, and pull updates via the messagepump. they would send messages too the messagepump to make changes to the faction. 
 We'd probably look copying some of the ecslib processors over to the client so that it can update itself instead of requesting information each tick. (i.e. orbits)
 The previously mentioned problem with data needing to be sanitized will be solved by ensuring datablobs are written so that they only contain data that a faction can legally know. (ie nameDB will no longer contain the names other factions have given the entites)
+## Current Work:
+In the MajorRefactor branch I began implementing the code from the old ECS-Comms branch back in.
+
+
+Some features added:
+
+### IGetValueHash interface
+this interface is used instead of overriding GetHash(). 
+it's currently implemented on ProtoEntity and some datablobs. 
+possibly I'll only send datablobs with this interface across the network. 
+basicaly the idea of this is: 
+* Get a hash of the data the client has
+* Request a hash from the server. 
+* Compare the two. 
+* If it doesn't match, compare hashes of objects down the tree. 
+* Once we found the smallest item (ie, a datablob) where the hashes don't match, we request that data from the server.
+
+This will allow a client to save local data, then update on connecting to a server later, without having to download everything. 
+Problems:
+Need to organize the datastructure a bit more hierarchical. 
+Need to change how ownership works, currently there is not a particularly efficient way to get everything that a faction owns from a manager.
+How the client should go about getting data:
+* Connect to the server
+* Connect/login to the faction. 
+* Request hash of faction. 
+* Request hash of known systems/managers
+* Request Hash of Owned Entities in those managers. 
+* Request Hash of datablobs in those entities. 
+* Request Data it doesn't have. 
+
+Other stuff that needs working out/streamlining:
+Ownership need to be set when creating an entity. 
+Changes to Owned entites need to be sent to the client. 
+Though maybe not all - for example the client could create a new ship localy when one is finished being constructed, as long as the guid were given. 
+
+Anything random *should* be sent by the server - IE the client shouldn't be able to game it by advancing in time ahead of the server to see how a dice roll comes out.
+  
