@@ -39,8 +39,9 @@ Some features added:
 ### IGetValueHash interface
 this interface is used instead of overriding GetHash(). 
 it's currently implemented on ProtoEntity and some datablobs. 
-possibly I'll only send datablobs with this interface across the network. 
-basicaly the idea of this is: 
+it's designed as a hierarchical data compare, ie, Faction -> StarSystem -> Ship/ColonyEntitys -> Datablobs. 
+possibly/probibly I'll only send datablobs with this interface across the network. 
+basically the idea of this is: 
 * Get a hash of the data the client has
 * Request a hash from the server. 
 * Compare the two. 
@@ -62,8 +63,30 @@ How the client should go about getting data:
 
 Other stuff that needs working out/streamlining:
 Ownership need to be set when creating an entity. 
-Changes to Owned entites need to be sent to the client. 
-Though maybe not all - for example the client could create a new ship localy when one is finished being constructed, as long as the guid were given. 
+Changes to Owned entities need to be sent to the client. 
+Though maybe not all - for example the client could create a new ship locally when one is finished being constructed, as long as the guid were given. 
 
 Anything random *should* be sent by the server - IE the client shouldn't be able to game it by advancing in time ahead of the server to see how a dice roll comes out.
+
+Other notes:
+I had the idea that for generated systems, we could just send the seed. this sounds like a great idea at first, until you realize that the player shouldn't know about most of that data, unless he's fully explored the system, thus breaking the second rule.  
+
+Fog of war makes networking hard. 
+at the moment each faction has a copy of each actual entity that it knows about. 
+although it's not a full copy of the entity (see Sensors and FogOfWar pages)
+it does have a copy of any movementDB (ie OrbitDB, TranslateDB etc). 
+for ships this makes a lot of sense, you want to be able to see what a ship you've detected is doing, if it's orbiting, moving, etc, you want to see that on the clients map. the data you get may not be 100 percent correct either (currently we are getting an accurate picture but that may change). 
+however for stars, planets moons, and most importantly comets and asteroids (because there are so many of them) which the player should fairly quickly be able to get accurate orbit data on, we've got a copy(or several depending on the number of factions that know about it) of an entity that's doing exactly the same thing, which will be putting an unneccisary load on the server (though clients are all good, since they have *only* the copy).
+so, TODO: figure out a way to have a reference of a datablob that does not get processed.
+We could maybe allow two entities to share a datablob, which would solve the problem, but could introduce some hard to find bugs ie. if we're processing the datablob by doing: `manager.GetEntitesWithDatablob<OrbitDB>()` then processing each of those entites, then we'll be processing the referenced datablob multiple times. for orbits this (probilby, from memory) wont cause problems since position is worked out from the epoch, however it's still processing it multiple times defeating the whole purpose. other datablobs where it's adding to it's current state *will* cause problems, which would likely be hard to debug. 
+If the processor uses `Manager.GetAllDatablobsOfType<OrbitDB>()` then most of these problems go away, maybe we should consider removing GetAllEntites ?
+this could still cause problems though, if we need access to other datablobs and we're doing:
+```
+list<OrbitDB> listOfOrbits = manager.GetAllDatablobsOfType<OrbitDB>();
+foreach(var orbitDB in lostOfOrbits)
+{
+    Entity entity = orbitDB.OwningEntity();
+    //this is where things break down, if we allow entites to share datablobs, the above code would need to return a list
+}
+```
   
