@@ -4,23 +4,23 @@ This makes it a little easier to get a given entities subpulse  (by myEntity.Man
 
 This is a fairly complex system since each game 'tick' can be a variable length of time, this is a feature that was inherited from aurora which worked fairly well there. this allows the game to progress fairly quickly from the players point of view during long boring economy/industry building and slow ship movement phases of the game, while subpulse interupts allow events to happen when they need to.
 
-Some of this info will change a little once the message pump has been completed - mostly how the ui gets notified of date changes. 
 
 # The Gameloop has three classes.
 
 ### TimeLoop:
-TimeLoop.cs:
- https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/TimeLoop.cs
+TimeLoop.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/Pulsar4X/Pulsar4X.ECSLib/GameLoop/TimeLoop.cs  
 This is the primary loop / pulse. - maybe look at renaming it to something else.
 
 ### The ManagerSubPulse:
-ManagerSubPulse.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/ManagerSubPulse.cs
-This handles the pulses on each star system, each entity manager has one.
+ManagerSubPulse.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/Pulsar4X/Pulsar4X.ECSLib/GameLoop/ManagerSubPulse.cs  
+This handles the pulses on each entity manager or star system.
 
-### The PulseActionDictionary:  
-https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/Processors/ActionDelegateEnum.cs
-This class primarly exsists due to delegates being close to impossible to serialise. it basicaly converts an enum(which can be serialised) into a function call.
-possibly in the future we can get rid of this class by having processors inherit from a common interface or abstract class.
+### The ProcessorManager:  
+ProcessorManager.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/Pulsar4X/Pulsar4X.ECSLib/GameLoop/ProcessorManager.cs  
+This class is created when Game is created, it then automaticaly creates and stores concrete classes for any class that derives from IHotloopProcessor, IInstanceProcessor, and, (in future) IRecalcProcessor
+the purpose of this class is to allow code to call a processor using a datablob as a reference, or more commonly call a processor to process all datablobs in a manager that has datablobs that the processor relates to. 
+
+This file also currently has the Interfaces for the IHotloopProcessor, IInstanceProcessor and IRecalcProcessor themselfs. 
 
 ## The TimeLoop
 This is responsible for running the pulses at a given rate if running continuously   
@@ -63,5 +63,4 @@ See the EconProcessor and OrbitProcessors for examples. note that because these 
 EntityInterupts again on the ManagerSubpulses and is added via ManagerSubpulses.AddEntityInterupt
 these are entity specific and will run a given process on a given entity on the given date.
 
-Interrupts are added using an enum which is linked to a processor in *ActionDelegateEnum.cs*
-to add a processor so it can be used as an interupt, first add an enum for it in the PulseActionEnum, then link the enum to the processor in the EnumProcessorMap dictionary. note that you are restricted in the info you can pass into the processor. if you need to pass something else, first consider adding a datablob to the relevant entity and getting the data that way, if that is not going to work then discuss it with the team. ie if it's something that will regularly be used across multiple processors and doesn't make sense in a datablob, we might consider adding another [threadstatic] field.
+Interrupts are added using the string name of the processor class name, ie: `GetType().Name` note that you are restricted in the info you can pass into the processor. if you need to pass something else, first consider adding a datablob to the relevant entity and getting the data that way, note that on construction, Hotloop processors get passed 'Game' some HotloopProcessors will use this to store static data.  if that is not going to work then discuss it with the team. ie if it's something that will regularly be used across multiple processors and doesn't make sense in a datablob, we might look at adding something simular to the IInstanceProcessors as well. 
