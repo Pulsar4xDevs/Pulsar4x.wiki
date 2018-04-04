@@ -10,14 +10,16 @@ Currently, the communication between UI and ECSLib is problimatic and has been f
 Current thought is a message pump should solve these problems.
 we need to prototype a messagepump and implement enough to test how well it will work and how much of an extra load it will create when adding new datablob features.
 
+## Update: Messagepump didn't work out as planned, instead I ended up moving the viewmodels and netcode into the ecsproject, this seems to have fixed the majority of the problems I was having with it. 
+
 Other goals for this and continuing architectural rework/refactors is to get to a place where adding new component features does not require editing existing files, but only creating new files (new datablobs, processors, viewmodels, views, and static data componentTemplates.)
 
-### Phase 1: Initial Message Pump interface
-#### Task 1: IncomingMessage Interface
-#### Task 2: OutgoingMessages hooks
+### Phase 1: Initial Message Pump interface  - N/A
+#### Task 1: IncomingMessage Interface       - N/A
+#### Task 2: OutgoingMessages hooks          - N/A
 Implement for future goal of multiple clients.
-### Phase 2: Proof of concept Orders
-#### Task 1: orders for at least two datablob features  
+### Phase 2: Proof of concept Orders         - Done
+#### Task 1: orders for at least two datablob features - 1/2 done.   
 Movement and cargo are good ones, since they are interlocked and depend on each other. 
 Maybe a construction order as well, since that has a lot of intricacies (adding, removing, reordering etc)   
 #### Task 2: Write tests for orders.
@@ -29,7 +31,7 @@ the system map & a control that uses nested lists/dictionaries of objects.
 How much work will it be to implement/convert new datablob fetures?  
 Is it expandable for future internet clients?
 Is it responsive enough?
-### Phase 5: Refactor
+### Phase 5: Refactor                         - Mostly Done
 #### Task 1: renaming 
 #### Task 2: removing dead code
 #### Task 3: writing more tests (move tests into respective projects rather than a separate test project?)
@@ -38,18 +40,18 @@ Is it responsive enough?
 Because ordering ships around and shooting at *something* is more fun.
 ### Phase 1: Clean up UI
 #### Task 1: a generic Entity control
-with tabs? for each datablob feature.
+with tabs? for each datablob feature.            - Not sure this works as well as I'd though astheticaly.
 #### Task 2: Generic datablob feature controls
 task 1 entity control should dynamically add the correct controls depending on what datablobs the entity has.
 once enough has been added, remove the colony view control.
-### Phase 2: Movement
+### Phase 2: Movement                            - Enough done for now. 
 hopefully most of this will have been completed in the previous goal/phases.
 
-### Phase 3: End of live event
+### Phase 3: End of life event
 #### Task 1: Asteroid heading for earth
 currently completed.
 #### Task 2: Ship order UI etc to move a ship to asteroid
-
+#### Task 3: Auto naming of Entitys
 ### Phase 4: Damage and Weapons
 #### Task 1: Damage/destruction to earth colony on asteroid collision.
 #### Task 2: basic ship Weapon
@@ -79,6 +81,9 @@ Player must now design the right types of ships to survive.
 
 ### Phase 4: Fog of war and Sensors.
 player will now have to set up a sensor net and find incoming asteroids to survive.
+#### This is somewhat done though I'm not sure I'm completely happy with it. 
+each faction has an entity of everything that the sensors pick up, the map/UI displays only entities that the faction owns. could end up being resource (memory) intensive as we've got multiple copies of entities i.e. the actual entity, then a copy for each faction that knows about it. so far we only have passive RF sensors. No differentiation between IR, Visual etc, the player can select what frequency the detector is most efficient at 'seeing'.
+more work needs to be done esp wrt planet and grav point surveys. (should different frequencies pick up different minerals? one freqency picks them all up? what?)
 
 ## Goal 3: Factions, Research and Other System exploitation.
 
