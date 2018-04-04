@@ -1,13 +1,11 @@
 ## EntityCommands
-
 This is how the player gives commands to an entity, and how the game handles those orders.
-### Clases:
-[Feature]`Command` class - each featureset that has orders needs one.
-`OrderableDB` datablob. - each entity that can be ordered needs one.
-`IOrderHandler` - an interface which handles the orders depending on whether server, client or singleplayer.
-`OrderableProcessor` - an IHotloop processor which runs every 10 min
 
-
+### Classes:
+[Feature]`Command` class - each featureset that has orders needs one.  
+`OrderableDB` datablob. - each entity that can be ordered needs one.  
+`IOrderHandler` - an interface which handles the orders depending on whether server, client or singleplayer.  
+`OrderableProcessor` - an IHotloop processor which runs every 10 min  
 ### EntityCommand BaseClass
 Each featureset should have a [feature]`Command.cs`
 which inherits from `EntityCommand`
