@@ -15,3 +15,4 @@ OrbitDBActual - much the same as it is now, gets processed normaly.
 OrbitDBSensor - fields and properties point up to OrbitDBActual. Doesn't get processed at all, but can be "read" from.
 
 a remote client might have to create an OrbitDBActual for itself, so it can process the orbits. but on the server, the real entity would have the OrbitDBActual, and 'sensor' entities (ie for a planet, this is an entity with everything that the player has detected - might have a position and orbit, but not a list of minerals.) 
+this would allow for a lot of flexability, an OrbitDBActual could be swapped in an out for OrbitDBSensor in the case where a sensor contact is not fully known. ie the sensor entity *could* have an OrbitDBActual if the sensor reading gives a different result than the Actual entity. 
