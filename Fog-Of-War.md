@@ -9,3 +9,9 @@ if viewmodels stick to dealing with this data, then the same viewmodels (and vie
 
 see also the Sensors and Detection wiki pages for details on entites are detected. 
  
+One problem with how things currently work, is that we're going to have a bunch of datablobs that get the exact same calculation, ie there's going to be an OrbitDB for every body for every faction, so if number of OrbitDB = bodies * factions. One way to fix this, might be to have two different OrbitDB that inherit from a common interface:
+IOrbitDB
+OrbitDBActual - much the same as it is now, gets processed normaly. 
+OrbitDBSensor - fields and properties point up to OrbitDBActual. Doesn't get processed at all, but can be "read" from.
+
+a remote client might have to create an OrbitDBActual for itself, so it can process the orbits. but on the server, the real entity would have the OrbitDBActual, and 'sensor' entities (ie for a planet, this is an entity with everything that the player has detected - might have a position and orbit, but not a list of minerals.) 
