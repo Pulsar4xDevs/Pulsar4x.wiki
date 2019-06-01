@@ -24,7 +24,18 @@ http://nssdc.gsfc.nasa.gov/planetary/factsheet/
 I'm unsure what was used as a base for the current system gen, but somone recently pointed this out to me, which could be usefull for future reference. 
 http://sol.trisen.com/downloads/wg.pdf
 
-# Usefull videos on MVVM:   
+
+This has been a particularly useful resource for math:  
+http://orbitsimulator.com/formulas/OrbitalElements.html
+(view source on the above page) 
+
+This also has been handy:  
+http://www.bogan.ca/orbits/kepler/orbteqtn.html
+
+# Collision detection:
+http://volgogradetzzz.blogspot.com/2011/05/swept-sat.html
+
+# Usefull videos on MVVM *Note we no longer use an MVVM pattern* :   
 Good overview and a little more history/basics:  
 https://www.youtube.com/watch?v=z5t90kvagTw  
 longer but a good practical step by step, and a bit more detailed:    
