@@ -31,6 +31,10 @@ http://orbitsimulator.com/formulas/OrbitalElements.html
 
 This also has been handy:  
 http://www.bogan.ca/orbits/kepler/orbteqtn.html
+and  
+https://downloads.rene-schwarz.com/download/M002-Cartesian_State_Vectors_to_Keplerian_Orbit_Elements.pdf
+also:
+https://github.com/RazerM/orbital/blob/0.7.0/orbital/utilities.py#L284
 
 # Collision detection:
 http://volgogradetzzz.blogspot.com/2011/05/swept-sat.html
