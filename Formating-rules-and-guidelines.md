@@ -1,29 +1,30 @@
 We follow typical .net rules, if you've got access to resharper, the defaults are a fairly good rule of thumb.
+```csharp
+class MyClassName //is UpperCamelCase
+{
+  private string _memberProperty; //is lowerCamelCase prefixed with an underscore.
+  string _noMod; //no modifier defaults to private. 
 
-        class MyClassName //is UpperCamelCase
-        {
-          private string _memberProperty; //is lowerCamelCase prefixed with an underscore.
+  protected string _memberProperty_; //is lowerCamelCase pre and postfix preferred.
 
-          protected string _memberProperty_; //is lowerCamelCase pre and postfix prefered.
+  /// <summary>
+  /// public Fields *should* have an intellisense summary
+  /// </summary>
+  public String MemberField {get;set;} //is UpperCamelCase (both private and public)
 
-          /// <summary>
-          /// public Fields *should* have an intelisense summary
-          /// </summary>
-          public String MemberField {get;set;} //is UpperCamelCase (both private and public)
+  private void MethodsAndFunctions() //are UpperCamelCase (both private and public)
+  {
+    string functionVars; //are lowerCamelCase.
+  }
 
-          private void MethodsAndFunctions() //are UpperCamelCase (both private and public)
-          {
-            string functionVars; //are lowerCamelCase.
-          }
-
-          /// <summary>
-          /// public Methods and Functions *should* always have an intelisense summary
-          /// </summary>
-          /// <param name="someParameter"></param>
-          public void MethodsAndFunctions(string someParameter) //and parameters should be lowerCamelCase
-          {}
-        }
-
+  /// <summary>
+  /// public Methods and Functions *should* always have an intellisense summary
+  /// </summary>
+  /// <param name="someParameter"></param>
+  public void MethodsAndFunctions(string someParameter) //and parameters should be lowerCamelCase
+  {}
+}
+```
 
 Method and Function length should not be too long. normal rules apply here.   
 Line length should not be too long, but since these days we all have wide screens these days, this is a bit rule of thumb.  
