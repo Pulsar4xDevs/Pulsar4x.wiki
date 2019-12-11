@@ -1,18 +1,30 @@
 Documentation
 
 * [Home](https://github.com/Pulsar4xDevs/Pulsar4x/wiki#welcome-to-pulsar4x)
+* Design
+    * [Networking](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Network-Play)
+    * [Sensors And Detection](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Sensors-And-Detection)
+    * [Movement](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Ship-Movement)
+    * [Fog of War](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Fog-Of-War)
+    * [Industry](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Industry)
+    * [Formatting](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Formating-rules-and-guidelines)
 * ECS
     * [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/ECS-FAQ)
+    * [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues)
     * [Roadmap](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/ECS:-Roadmap)
 * Processes
+    * [Game Loop](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts)
     * [Component Json Parsing](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Component-Definitions-and-the-JsonParser.)
     * [Authentication](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Authentication)
 * Datatypes
     * [Entities](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Types)
     * [Attributes](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/AttributeDataBlobs)
+    * [Ships and Colonies](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Components-and-ships-colonies-other-higher-level-entitys)
+    * [Commands](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Commands-Orders-and-Actions)
     * [Special](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Special-DataBlobs)
 * Guides and Resources
     * [New Component Features](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/HowTo-Add-a-new-component-feature)
     * [External Resources ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Usefull-Links)
     * [Traversing the DataStructure](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Traversing-the-DataStructure)
-    * 
+    * [Unit Tests](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Unit-Tests)
+    * [Setting up a ETO Form](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Eto.Forms)
