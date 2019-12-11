@@ -1,6 +1,6 @@
 Entities are made up of a number of Ability Datablobs.
 these abilities get their values from Components.
-Components are Entities which are made up of Attribute Datablobs.   
+~~Components are Entities which are made up of Attribute Datablobs.~~ components are no-longer ECS type "entities", I need to sit down and re-write how they work, they're still somewhat similar to whats written, it's mostly just the structure of the components and facilities that have changed, which alleviated a bunch of problems with trying to fit them into the ECS style architecture, which made some things very confusing.     
 
 An high level Entity has a ComponentInstanceDB which contains a dictionary of Component type entities. 
 thid dictionary holds the Entity of a component as a key, and a list of ComponentInstance as a value:
