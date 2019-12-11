@@ -1,6 +1,8 @@
 
 
-# Programing Architecture:
+# Programming Architecture:
+### My philosophy on how the game/games in general should be structured, and on patterns/anti-patterns and different "rules" in general has changed a lot over the course of writing pulsar, some of the links here I no longer believe are a good idea, however I still believe it's good to learn of them and understand them. 
+ 
 A very good book on architectural patterns, highly recommended:
 http://gameprogrammingpatterns.com/contents.html  
 
@@ -21,7 +23,7 @@ Click on the planets and look at "Mean Orbital Elements (J2000)" section for cre
 and also the atmosphere section for atmo gasses.
 http://nssdc.gsfc.nasa.gov/planetary/factsheet/
 
-I'm unsure what was used as a base for the current system gen, but somone recently pointed this out to me, which could be usefull for future reference. 
+I'm unsure what was used as a base for the current system gen, but someone recently pointed this out to me, which could be useful for future reference. 
 http://sol.trisen.com/downloads/wg.pdf
 
 
