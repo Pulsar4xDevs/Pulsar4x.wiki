@@ -55,22 +55,27 @@ http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
 ### ComponentSD
 These define both Ship components, and Installations.
-The core of the game engine sees ShipComponents and Installations as the same type of object,
-they are both Entitys which are made up of DataBlobs that define their abilities.
-They are made up of a ComponentSD which contains a list of ComponentAbilitySD
+The core of the game engine sees ShipComponents and Installations as the same type of object.
+The engine code reads the json files, json files which are labled "ComponentTemplates" ie:
+`"Type": "ComponentTemplates",` at the top of the file are treated as a json dictionary of components.
+the key is a guid which represents the component template's ID, and the value is data which makes up the component. (at some point I might change this and make it save to a list instead of a kvp dictionary)
+Most of the entries at the start of each json ComponentTemplate should make sense:
 
-Class can be found here:
-https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/Pulsar4X/Pulsar4X.ECSLib/StaticData/ComponentSD.cs
-
-
-### ComponentSD Formula Fields: ###
-
-- SizeFormula    
-- HTKFormula    
-- CrewReqFormula    
-- MineralCostFormula This is actually an Dictionary<Guid,String>    
-- ResearchCostFormula    
-- CreditCostFormula    
+`"Name":` a text field for the name of the component
+`"Description":` a text field for the description of the component
+`"ID":` a guid entry, this should match the key
+`"MassFormula":` a formula entry which calculates the mass of the component
+`"VolumeFormula":` a formula entry which calculates the volume of the component
+`"HTKFormula":` a formula entry which calculates the hitpoints of the component
+`"CrewReqFormula":` a formula entry which calculates the crew requirement of the component
+`"ResourceCostFormula":` this should be a key,value pair dictionary. the key should be the ID of a mineral or refined material. The value is the amount, and can be a formula. 
+"ResearchCostFormula":` a formula entry which calculates the research cost requirement of the component (components typicaly need to be researched after they've been designed by the player, can be 0)
+"CreditCostFormula":` a formula entry which calculates the credit cost requirement of the component (not currently used anywhere)
+"BuildPointCostFormula":` a formula entry which calculates the construction cost requirement of the component
+"MountType":` this should be a comma separated list, see bellow for a list of ComponentMountTypes, describes what this can be installed on. 
+"CargoTypeID":` if the above list includes "ShipCargo" this should have a guid which matches one of the CargoType guid in CargoTypes.json
+"IndustryTypeID":` this should match one of the IndustryType guid from the IndustryTypes.json an industry component which can construct this type of industry item will be able to make this.
+`"ComponentAbilitySDs":` this is a list of "ComponentAbilitySD" each of these "attributes" (should be attributes, note to self to fix this) help define what the component design ui displays in game. if one of these attributesis tagged as `DataBlobArgs()` and has the `AbilityDataBlobType` it will attempt to create a hardcode attribute of the datablobtype (needs renaming) when the component template is loaded. these define what the component is actualy capable of doing once installed on a ship or colony. 
 
 ### ComponentSD Parameters: ###
 
@@ -90,10 +95,18 @@ As well as the built in ones found here:
 http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 We also have:
 - Ability(int index) this returns the ability at the given index
+- Ability('Ability Name') this returns the ability of the given name. 
 - TechData(Guid techGuid)
 - DataBlobArgs() this will return a list<object> filled with each of the parameters fed it. used in an AbilitySD that has the DataBlobType set.
 - GuidString(Guid someGuid) this will return a guid, used in conjunction with DataBlobArgs when a guid needs to be passed as an argument for datablob creation.
 - EnumDict(EnumType) this is used in conjunction with the dictionary.
+
+### ComponentMountTypes: ###
+- ShipComponent       
+- ShipCargo           
+- PlanetInstallation  
+- PDC                 
+- Fighter             
 
 ### Component Json Example: Engine ###
     "Name": "Engine",
