@@ -3,7 +3,7 @@ A fan-made project to recreate a more user-friendly and better optimized version
 
 
 Here is a [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues).   
+Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).   
 
 
 ***
