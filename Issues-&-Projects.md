@@ -3,7 +3,7 @@ Currently, all issues / tasks being currently being worked on are in the stored 
 
 [Tasks](https://github.com/Pulsar4xDevs/Pulsar4x/projects/3)
 
-Longer term planning is in the ECS roadmap. (TODO)
+Longer term planning is in the ECS roadmap.
 
 [ECS Roadmap](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/ECS:-Roadmap)
 
