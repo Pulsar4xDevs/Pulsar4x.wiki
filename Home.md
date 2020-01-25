@@ -19,8 +19,10 @@ Also we're recruiting. We need people who:
 
 ***
 
-### External Links   
-Our [Subforum](http://aurora2.pentarch.org/index.php?board=169.0).  
-Gitter: https://gitter.im/Pulsar4x/Lobby  
-IRC Channel on IRC Freenode per [Webclient](http://webchat.freenode.net/). Just Enter #Pulsar4x as your Channel.  
+### External Links
+Discord [Server](https://discord.gg/3uwCQSn)  
+Aurora [Subforum](http://aurora2.pentarch.org/index.php?board=169.0)
+Gitter [Community](https://gitter.im/Pulsar4x/Lobby)
+IRC [Channel](http://webchat.freenode.net/).
+On IRC Freenode webclient Just Enter #Pulsar4x as your Channel.  
 
