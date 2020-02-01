@@ -1,8 +1,8 @@
 # Instructions:
 First check the platform specfic section for  
-(Windows)[]
-(Linux)[]
-(Mac)[]
+(Windows)[https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#windows]
+(Linux)[https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#linux]
+(Mac)[https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#mac]
 And follow any instructions there.
 
 NOTE: you'll need a 64-bit PC. possibly 32-bit Windows could work but some libraries are not available on 32-bit Linux. 
@@ -87,11 +87,12 @@ Right now i (Houkime) can't even post Pulsar4X to [AUR](https://aur.archlinux.or
 Although technically I (Houkime) can (there are packages for mono in official Arch repos, and also msbuild and nuget in AUR), i (Houkime) am sure not the one that wants to maintain and debug such an install.  
 If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I (Houkime) can prepare an initial PKGBUILD for you to own and maintain.
 
-# Mac (Se5a)
+# Mac
 
+### Notes (Se5a)
 mono + GTK + Xamarin Studio http://www.monodevelop.com/download/
 
-# General (Se5a)
-
+# General
+###Other IDE options
 Another IDE option is the cross platform Rider from JetBrains. I (Se5a) am currently using this under Linux and it's a good option. A bit heavier than MonoDevelop but it's lighter and more responsive than Visual Studio. Another option is VSCode which is light, but required a bit of setup.
 
