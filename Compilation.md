@@ -2,8 +2,6 @@
 
 # Linux
 
-# Mac
-Hi. Reporting some results.
 I wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
 There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
 
@@ -53,3 +51,5 @@ Maybe if I _really_ like it I will fork it and port to syntactically-similar but
 Right now i can't even post Pulsar4X to [AUR](https://aur.archlinux.org) (despite automated builds being possible as shown above) because of MS infrastructure it relies upon.  
 Although technically I can (there are packages for mono in official Arch repos, and also msbuild and nuget in AUR), i'm sure not the one that wants to maintain and debug such an install.  
 If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I can prepare an initial PKGBUILD for you to own and maintain.
+
+# Mac
