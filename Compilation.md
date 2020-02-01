@@ -4,10 +4,11 @@ Clone the project in visual studios, download the 4.7 version of the .NET Framew
 
 # Linux
 
-I wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
-There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
 
 ## Instructions (for a Debian-based OS)
+
+I wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
+There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
 
 Testing OS was MXLinux 19 which is based on Debian 10. 
 I used a clean virtual machine to keep my Arch install away from MS stuff. Order is important because of xbuild-msbuild conflict described below.
