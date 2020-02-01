@@ -6,9 +6,9 @@ A fan-made project to recreate a more user-friendly and better optimized version
 #### How to [Compile](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation).
 #### Here are some [FAQs](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
 #### Here are our current [Tasks](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
-#### Our current [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/projects).  
-#### We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues) .
-
+#### Our current [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
+#### Documentation is available on the [Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
+#### We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues).
 
 
 ***
@@ -16,12 +16,10 @@ A fan-made project to recreate a more user-friendly and better optimized version
 ### Community
 
 * Discord [Server](https://discord.gg/3uwCQSn) (primary)
-* Wiki [Home](https://github.com/Pulsar4xDevs/Pulsar4x/wiki) (primary)
 * Aurora [Subforum](http://aurora2.pentarch.org/index.php?board=169.0)
 * Gitter [Community](https://gitter.im/Pulsar4x/Lobby)
 * IRC [Channel](http://webchat.freenode.net/) (inactive)
   * Enter #Pulsar4x as your Channel.  
-
 
 ***
 
