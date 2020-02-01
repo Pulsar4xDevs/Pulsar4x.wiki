@@ -1,8 +1,9 @@
 # Instructions:
-First check the platform specfic section for  
-(Windows)[https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#windows]
-(Linux)[https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#linux]
-(Mac)[https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#mac]
+First check the platform specfic section for
+
+[Windows](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#windows)
+[Linux](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#linux)
+[Mac](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#mac)
 And follow any instructions there.
 
 NOTE: you'll need a 64-bit PC. possibly 32-bit Windows could work but some libraries are not available on 32-bit Linux. 
