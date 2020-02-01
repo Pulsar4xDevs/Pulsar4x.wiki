@@ -25,7 +25,7 @@ A fan-made project to recreate a more user-friendly and better optimized version
 
 Also we're recruiting. We need people who:
 * Are interested, seriously if you are interested then that is all you really need to know , you can learn the rest "on the job".
-* Can code C#, tho any language will do, we'll teach you C# (hell Nathan learnt C# to work on Pulsar)
+* Can code C#, tho any language will do, C# is pretty easy to pick up. 
 * Can do nice Art (we want to make a pretty UI)
 * Can work with JSON (there is a lot of data to be setup, research, names, gases, etc.)
 * Want to work on pulsar (seriously this is the important one, even if you don't know anything else YOU CAN LEARN)
