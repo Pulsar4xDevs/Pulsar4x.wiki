@@ -1,9 +1,13 @@
-# Welcome to Pulsar4x.  
-A fan-made project to recreate a more user-friendly and better optimized version of Aurora4x.
+# Welcome to Pulsar4x.
+  
+A fan-made project to recreate a more user-friendly and better optimized version of Aurora, a 4x space sim created by Steve Walmsley. Pulsar4x is developed in C#. The long term goal of the project was originally to reproduce a feature-complete clone of Aurora. However, due to Steve Walmsley picking up development on his own C# version of Aurora, this has started to vear off on its own path, and has become a flexible, moddable aurora-like engine.
+
+
 
 
 Here is a [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).   
+Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
+We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues) 
 
 
 ***
