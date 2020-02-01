@@ -4,10 +4,10 @@ A fan-made project to recreate a more user-friendly and better optimized version
 
 
 
-How to [Compile](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation)
-Here is a [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
-We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues) 
+#### How to [Compile](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation).
+#### Here are some [FAQs](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
+#### Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
+#### We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues) .
 
 
 ***
