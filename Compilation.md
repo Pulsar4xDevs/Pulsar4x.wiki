@@ -1,17 +1,49 @@
+# Instructions:
+First check the platform specfic section for  
+(Windows)[]
+(Linux)[]
+(Mac)[]
+And follow any instructions there.
+
+NOTE: you'll need a 64-bit PC. possibly 32-bit Windows could work but some libraries are not available on 32-bit Linux. 
+You'll need SDL2 installed. 
+
+1. Clone the Git Repo.
+
+2. Open the solution file "Pulsar4X\Pulsar4X.sln". in Monodevelop, Visual Studio, or Rider.
+
+	a. If you're running Windows: Should work. 
+
+	b. If you're running Linux: Should work.
+
+	c. If you're running Mac: you'll need xamarin studio to compile it for Mac. Let me know, as of 2019.07, this is not yet tested.
+
+4. Set the imguinetUI project as the startup project. 
+
+5. Run/debug to compile and run the project.  
+
 # Windows
 
-Clone the project in visual studios, download the 4.7 version of the .NET Framework and run the ImgGui project
+## Details
+To compile and debug Pulsar4x we recommend VisualStudio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
+
+
 
 # Linux
 
+## Instructions (Se5a)
+MonoDevelop Mono-Complete and we recomended that you also install: Monodevelop-nunit (to run the unit tests)
 
-## Instructions (for a Debian-based OS)
+For the current UI to work, you'll need SDL version 2.0.5 or higher, if you're running Ubuntu < than 18, you'll likely need to compile and install SDL from source, if your update repositories are high enough you should be fine. This shouldnt be a problem on Windows since the dll is included for the Windows build. Note, you may have a permissions problem that I've been unable to fully figure out [that's mentioned in this issue](https://github.com/Pulsar4xDevs/Pulsar4x/issues/216
+)
 
-I wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
+## Instructions (Terminal on a Debian-based OS) (Houkime)
+
+I (Houkime) wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
 There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
 
 Testing OS was MXLinux 19 which is based on Debian 10. 
-I used a clean virtual machine to keep my Arch install away from MS stuff. Order is important because of xbuild-msbuild conflict described below.
+I (Houkime) used a clean virtual machine to keep my Arch install away from MS stuff. Order is important because of xbuild-msbuild conflict described below.
 
 ```
 sudo apt install apt-transport-https dirmngr
@@ -28,7 +60,7 @@ msbuild Pulsar4x.sln -t:Build
 mono Pulsar4X.ImGuiNetUI/bin/Debug/net47/Pulsar4X.ImGuiNetUI.exe
 ```
 
-## Notes
+### Notes
 
 * first few commands are from here: https://www.monodevelop.com/download/#fndtn-download-lin-debian
 * `mono-xbuild` is currently being deprecated by Mono (unfortunately) in favor of Microsoft `msbuild` which is somewhat less readily compilable from sources (if avoiding preexisting dotnet binaries) and is not in official repos.
@@ -40,19 +72,26 @@ mono Pulsar4X.ImGuiNetUI/bin/Debug/net47/Pulsar4X.ImGuiNetUI.exe
 * The above fact also means that when installing MonoDevelop you need to ensure that `msbuild` is installed before `mono-xbuild` (MonoDevelop has an indirect dependency on `mono-xbuild` so you can't omit the latter). You might want to install `msbuild` separately first.
 * Build process rises around 100 warnings, but no errors.
 
-## Screenie
+### Screenie
 
 ![pulsar_screen](https://user-images.githubusercontent.com/32805122/73322851-66999180-423d-11ea-896e-fabaf54254c8.jpg)
 
-## Behavior
+### Behavior
 
-There are some small weird details in how UI operates (may report as separate issues when have time) and i have nothing to compare it with, but overall seems to be working fine.
+There are some small weird details in how UI operates (may report as separate issues when have time) and i (Houkime) have nothing to compare it with, but overall seems to be working fine.
 
-## Further Notes
+### Further Notes
 
-Maybe if I _really_ like it I will fork it and port to syntactically-similar but infrastructurally different [Vala](https://en.wikipedia.org/wiki/Vala_(programming_language) ) to make it less cumbersome.  
-Right now i can't even post Pulsar4X to [AUR](https://aur.archlinux.org) (despite automated builds being possible as shown above) because of MS infrastructure it relies upon.  
-Although technically I can (there are packages for mono in official Arch repos, and also msbuild and nuget in AUR), i'm sure not the one that wants to maintain and debug such an install.  
-If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I can prepare an initial PKGBUILD for you to own and maintain.
+Maybe if I (Houkime) _really_ like it I will fork it and port to syntactically-similar but infrastructurally different [Vala](https://en.wikipedia.org/wiki/Vala_(programming_language) ) to make it less cumbersome.  
+Right now i (Houkime) can't even post Pulsar4X to [AUR](https://aur.archlinux.org) (despite automated builds being possible as shown above) because of MS infrastructure it relies upon.  
+Although technically I (Houkime) can (there are packages for mono in official Arch repos, and also msbuild and nuget in AUR), i (Houkime) am sure not the one that wants to maintain and debug such an install.  
+If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I (Houkime) can prepare an initial PKGBUILD for you to own and maintain.
 
-# Mac
+# Mac (Se5a)
+
+mono + GTK + Xamarin Studio http://www.monodevelop.com/download/
+
+# General (Se5a)
+
+Another IDE option is the cross platform Rider from JetBrains. I (Se5a) am currently using this under Linux and it's a good option. A bit heavier than MonoDevelop but it's lighter and more responsive than Visual Studio. Another option is VSCode which is light, but required a bit of setup.
+
