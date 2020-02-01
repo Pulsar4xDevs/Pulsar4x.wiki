@@ -29,8 +29,10 @@ The IDE will have a number of errors but build the solution anyway, VS will get 
 
 # Windows
 
-## Details
+## Details 
 To compile and debug Pulsar4x we recommend VisualStudio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
+
+When cloning the project in visual studios, download the 4.7 version of the .NET Framework and run the ImgGui project
 
 
 
