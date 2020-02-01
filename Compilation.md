@@ -24,6 +24,9 @@ You'll need SDL2 installed.
 
 5. Run/debug to compile and run the project.  
 
+**Important: there are a number of NuGet packages that VS/Monodevelop should automaticaly get the first time you attempt to build. 
+The IDE will have a number of errors but build the solution anyway, VS will get the packages for you.**
+
 # Windows
 
 ## Details
