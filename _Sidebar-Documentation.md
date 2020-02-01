@@ -3,7 +3,9 @@ Documentation
 * [Home](https://github.com/Pulsar4xDevs/Pulsar4x/wiki#welcome-to-pulsar4x)
 * Contribution
     * [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects)
+    * [Compilation](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation)
     * [FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ)
+
 * Design
     * [Networking](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Network-Play)
     * [Sensors And Detection](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Sensors-And-Detection)
