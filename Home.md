@@ -3,11 +3,24 @@
 A fan-made project to recreate a more user-friendly and better optimized version of Aurora, a 4x space sim created by Steve Walmsley. Pulsar4x is developed in C#. The long term goal of the project was originally to reproduce a feature-complete clone of Aurora. However, due to Steve Walmsley picking up development on his own C# version of Aurora, this has started to vear off on its own path, and has become a flexible, moddable aurora-like engine.
 
 
-
 #### How to [Compile](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation).
 #### Here are some [FAQs](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-#### Here is [what to do](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
+#### Here are our current [Tasks](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
+#### Our current [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/projects).  
 #### We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues) .
+
+
+
+***
+
+### Community
+
+* Discord [Server](https://discord.gg/3uwCQSn) (primary)
+* Wiki [Home](https://github.com/Pulsar4xDevs/Pulsar4x/wiki) (primary)
+* Aurora [Subforum](http://aurora2.pentarch.org/index.php?board=169.0)
+* Gitter [Community](https://gitter.im/Pulsar4x/Lobby)
+* IRC [Channel](http://webchat.freenode.net/) (inactive)
+  * Enter #Pulsar4x as your Channel.  
 
 
 ***
@@ -23,10 +36,4 @@ Also we're recruiting. We need people who:
 
 ***
 
-### External Links
-* Discord [Server](https://discord.gg/3uwCQSn) (primary)
-* Aurora [Subforum](http://aurora2.pentarch.org/index.php?board=169.0)
-* Gitter [Community](https://gitter.im/Pulsar4x/Lobby)
-* IRC [Channel](http://webchat.freenode.net/) (inactive)
-  * Enter #Pulsar4x as your Channel.  
 
