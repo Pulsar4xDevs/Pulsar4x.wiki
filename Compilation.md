@@ -1,5 +1,7 @@
 # Windows
 
+Clone the project in visual studios, download the 4.7 version of the .NET Framework and run the ImgGui project
+
 # Linux
 
 I wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
