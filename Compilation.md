@@ -1,9 +1,9 @@
 # Instructions:
 First check the platform specfic section for
 
-#### [Windows](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#windows)
-#### [Linux](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#linux)
-#### [Mac](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#mac)
+#### [Windows](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#windows-1)
+#### [Linux](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#linux-1)
+#### [Mac](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#mac-1)
 
 And follow any instructions there.
 
