@@ -26,6 +26,7 @@ Documentation
     * [Special](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Special-DataBlobs)
 * Guides and Resources
     * [ECS FAQ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/ECS-FAQ)
+    * [UI info] https://github.com/Pulsar4xDevs/Pulsar4x/wiki/IMGUI.Net
     * [New Component Features](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/HowTo-Add-a-new-component-feature)
     * [External Resources ](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Usefull-Links)
     * [Traversing the DataStructure](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Traversing-the-DataStructure)
