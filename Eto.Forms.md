@@ -1,5 +1,6 @@
 # Stuff about Eto.Forms go here.
 ## Pulsar no longer uses Eto.Forms for ui, however I'm loath to delete this page compleatly as it still contains some good generic Eto.Forms info, which could be useful for others googling Eto.Forms stuff. 
+See also https://github.com/Pulsar4xDevs/Pulsar4x/wiki/IMGUI.Net for info on the library we're now using for UI
 
 # How to setup Visual Studio:
 To start creating Eto forms you'll want to get the Eto.Forms Visual Studio Addin.
