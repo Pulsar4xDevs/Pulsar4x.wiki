@@ -41,6 +41,18 @@ Are very similar and work nearly exactly the same as the above:
 * Updates the SystemLocalDateTime, which fires the SystemDateChangedEvent (which can be subscribed to for ui updates)
 * Repeats the process till the SystemLocalDateTime is at the target DateTime given to it by the TimeLoop.
 
+
+##Processors
+###IHotloopProcessor
+classes which inherit from this interface get added to the Processor manager automatically.
+These get fired on a given game tick frequency. this is set in the inherited classes RunFrequency
+They typcialy process all the enitites in a starsystem which have the related Datablob (set in the inherited class's `GetParameterType` 
+
+###IInstanceProcessor
+like the IHotloopProcessor classes which inherit from this get added to the processor manager automatically. 
+unlike the hotloop processors, these can get fired at any time, typically on a given event, they typicaly process a single given entity, rather than all the entities in a starsystem.
+ 
+
 ## Threading:
 ### UI tend to need to be run on a single thread,
 TimeLoop and ManagerSubpulses both have code so that the master(UI) thread can subscribe to the GameGlobalDateTime and SystemLocalDateTime events, and these events will be marshalled to the master(UI) thread by the TimeLoop or System
