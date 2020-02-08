@@ -42,13 +42,13 @@ Are very similar and work nearly exactly the same as the above:
 * Repeats the process till the SystemLocalDateTime is at the target DateTime given to it by the TimeLoop.
 
 
-##Processors
-###IHotloopProcessor
+## Processors:
+### IHotloopProcessor:
 classes which inherit from this interface get added to the Processor manager automatically.
 These get fired on a given game tick frequency. this is set in the inherited classes RunFrequency
 They typcialy process all the enitites in a starsystem which have the related Datablob (set in the inherited class's `GetParameterType` 
 
-###IInstanceProcessor
+### IInstanceProcessor:
 like the IHotloopProcessor classes which inherit from this get added to the processor manager automatically. 
 unlike the hotloop processors, these can get fired at any time, typically on a given event, they typicaly process a single given entity, rather than all the entities in a starsystem.
  
