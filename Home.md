@@ -8,6 +8,7 @@ A fan-made project to recreate a more user-friendly and better optimized version
 #### Here are our current [Tasks](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
 #### Our current [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
 #### Documentation is available on the [Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
+#### How the game is supposed to work on the [Gameplay Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
 #### We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues).
 
 
