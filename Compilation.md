@@ -10,6 +10,8 @@ And follow any instructions there.
 NOTE: you'll need a 64-bit PC. possibly 32-bit Windows could work but some libraries are not available on 32-bit Linux. 
 You'll need SDL2 installed. 
 
+Install the [.NET Framework 4.7 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net47-developer-pack-offline-installer)
+
 1. Clone the Git Repo.
 
 2. Open the solution file "Pulsar4X\Pulsar4X.sln". in Monodevelop, Visual Studio, or Rider.
@@ -34,7 +36,7 @@ To compile and debug Pulsar4x we recommend VisualStudio 2019 Community Edition. 
 
 When cloning the project in visual studios, download the 4.7 version of the .NET Framework and run the ImgGui project
 
-
+### [.NET Framework 4.7 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net47-developer-pack-offline-installer)
 
 # Linux
 
