@@ -2,14 +2,14 @@
   
 A fan-made project to recreate a more user-friendly and better optimized version of Aurora, a 4x space sim created by Steve Walmsley. Pulsar4x is developed in C#. The long term goal of the project was originally to reproduce a feature-complete clone of Aurora. However, due to Steve Walmsley picking up development on his own C# version of Aurora, this has started to vear off on its own path, and has become a flexible, moddable aurora-like engine.
 
-
-How to [Compile](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation).
-Here are some [FAQs](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
-Here are our current [Tasks](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
-Our current [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
-Documentation is available on the [Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
-How the game is supposed to work on the [Gameplay Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
-We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues).
+### Quicklinks  
+* How to [Compile](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation).
+* Here are some [FAQs](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/FAQ).  
+* Here are our current [Tasks](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Issues-&-Projects).  
+* Our current [Projects](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
+* Documentation is available on the [Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
+* How the game is supposed to work on the [Gameplay Wiki](https://github.com/Pulsar4xDevs/Pulsar4x/projects).
+* We track bugs in [Issues](https://github.com/Pulsar4xDevs/Pulsar4x/issues).
 
 ***
 
