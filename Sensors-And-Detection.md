@@ -44,12 +44,12 @@ and the Distortion.
 Note that Distortion gets a 2 * penalty if the peak signal falls outside the receivers capability.
 
 An ideal detection looks like this:  
-![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/doc/IdealDetection.png)  
-![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/doc/IdealDetails.png)  
+![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/doc/IdealDetection.png)  
+![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/doc/IdealDetails.png)  
 An less ideal but not too bad looks like this:  
-![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/doc/AvgQualityDetection.png)  
+![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/doc/AvgQualityDetection.png)  
 A poor quality detection looks like this:  
-![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/ECS-CrossPlatform/doc/PoorQualityDetection.png)  
+![](https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/doc/PoorQualityDetection.png)  
 
 Position and movement accuracy is entirely based off the SignalStrength.
 Quality is (will be) used for more detailed information, such as mass, total thrust, component info etc.
