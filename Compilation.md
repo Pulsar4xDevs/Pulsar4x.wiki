@@ -10,7 +10,8 @@ And follow any instructions there.
 NOTE: you'll need a 64-bit PC. possibly 32-bit Windows could work but some libraries are not available on 32-bit Linux. 
 You'll need SDL2 installed. 
 
-Install the [.NET Framework 4.7 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net47-developer-pack-offline-installer)
+~~Install the [.NET Framework 4.7 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net47-developer-pack-offline-installer)~~
+currently the Master version is still using .net 4.7, but the devBranch is now using .netcore 2.2 you'll need the netcore sdk for the dev branch. 
 
 1. Clone the Git Repo.
 
