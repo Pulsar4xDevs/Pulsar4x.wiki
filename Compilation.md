@@ -7,13 +7,17 @@ First check the platform specfic section for
 
 And follow any instructions there.
 
-NOTE: you'll need a 64-bit PC. possibly 32-bit Windows could work but some libraries are not available on 32-bit Linux. 
-You'll need SDL2 installed. 
 
-~~Install the [.NET Framework 4.7 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net47-developer-pack-offline-installer)~~
-currently the Master version is still using .net 4.7, but the devBranch is now using .netcore 2.2 you'll need the netcore sdk for the dev branch. 
+NOTE:  
+You WILL run into problems if your regional settings use comma for decimals and dots for neumeric seperation. this is a known [issue]( https://github.com/Pulsar4xDevs/Pulsar4x/issues/291) that will get fixed *eventually* (or you know, if you've done this sort of thing before and want to give it a shot, talk to us, and submit a pull request)  
+You'll need a 64-bit PC. (possibly 32-bit Windows could work but some libraries are *not* available on 32-bit Linux.)  
+Linux will need SDL2 installed, though windows should work with the included SDL2 libs.  
 
-1. Clone the Git Repo.
+Install the [.NET Core 3.1 SKD](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+
+
+1. *Clone* the Git Repo.  
+     Emphasis on "Clone" just downloading the source wont work due to a bit of code which grabs the git commit version. 
 
 2. Open the solution file "Pulsar4X\Pulsar4X.sln". in Monodevelop, Visual Studio, or Rider.
 
@@ -27,27 +31,31 @@ currently the Master version is still using .net 4.7, but the devBranch is now u
 
 5. Run/debug to compile and run the project.  
 
-**Important: there are a number of NuGet packages that VS/Monodevelop should automaticaly get the first time you attempt to build. 
+**Important: there are a number of NuGet packages that VS/Monodevelop/Rider should automaticaly get the first time you attempt to build. 
 The IDE will have a number of errors but build the solution anyway, VS will get the packages for you.**
 
 # Windows
 
 ## Details 
-To compile and debug Pulsar4x we recommend VisualStudio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
+To compile and debug Pulsar4x we recommend minimum VisualStudio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
 
-When cloning the project in visual studios, download the 4.7 version of the .NET Framework and run the ImgGui project
+When cloning the project in visual studios, download the 3.1x version of the .NET Core SDK (not just the runtime) and run the ImgGui project
 
-### [.NET Framework 4.7 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net47-developer-pack-offline-installer)
+### [.NET Core 3.1 SKD](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 
 # Linux
 
 ## Instructions (Se5a)
-MonoDevelop Mono-Complete and we recomended that you also install: Monodevelop-nunit (to run the unit tests)
+For linux I'd recommend Rider over Monodevelop due to MS appearing to be playing the Embrace Extend Extinguish game. (mostly due to just not caring enough about the Linux platform to put the effort into monodevelop debugging.  
 
-For the current UI to work, you'll need SDL version 2.0.5 or higher, if you're running Ubuntu < than 18, you'll likely need to compile and install SDL from source, if your update repositories are high enough you should be fine. This shouldnt be a problem on Windows since the dll is included for the Windows build. Note, you may have a permissions problem that I've been unable to fully figure out [that's mentioned in this issue](https://github.com/Pulsar4xDevs/Pulsar4x/issues/216
+
+
+For the current UI to work, you'll need SDL version 2.0.5 or higher, if you're running Ubuntu < than 18, you'll likely need to compile and install SDL from source, if your update repositories are high enough you should be fine. This shouldn't be a problem on Windows since the dll is included for the Windows build. 
+Note, you may have a permissions problem that I've been unable to fully figure out [that's mentioned in this issue](https://github.com/Pulsar4xDevs/Pulsar4x/issues/216
 )
 
 ## Instructions (Terminal on a Debian-based OS) (Houkime)
+Note, these instructions are old and havint been updated since the switch over from .net 4.7 to dotnet core.
 
 I (Houkime) wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
 There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
@@ -98,11 +106,10 @@ Although technically I (Houkime) can (there are packages for mono in official Ar
 If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I (Houkime) can prepare an initial PKGBUILD for you to own and maintain.
 
 # Mac
-
+## Currently we don't have anyone on the dev team who uses mac. in theory it should be able build and run, but we have no idea the problems if any that will pop up, or what specific libraries you'll need. you'll likely need to install SDL 2.1
 ### Notes (Se5a)
 mono + GTK + Xamarin Studio http://www.monodevelop.com/download/
 
 # General
 ### Other IDE options
-Another IDE option is the cross platform Rider from JetBrains. I (Se5a) am currently using this under Linux and it's a good option. A bit heavier than MonoDevelop but it's lighter and more responsive than Visual Studio. Another option is VSCode which is light, but required a bit of setup.
-
+Another IDE... editor rather? option is Visual Studio Code, if you can stomach setting it up. 
