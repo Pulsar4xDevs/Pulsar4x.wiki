@@ -106,7 +106,7 @@ Although technically I (Houkime) can (there are packages for mono in official Ar
 If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I (Houkime) can prepare an initial PKGBUILD for you to own and maintain.
 
 # Mac
-## Currently we don't have anyone on the dev team who uses mac. in theory it should be able build and run, but we have no idea the problems if any that will pop up, or what specific libraries you'll need. you'll likely need to install SDL 2.1
+## Currently we don't have anyone on the dev team who uses mac. in theory it should be able build and run, but we have no idea the problems if any that will pop up, or what specific libraries you'll need. you'll likely need to install SDL 2.0.5
 ### Notes (Se5a)
 mono + GTK + Xamarin Studio http://www.monodevelop.com/download/
 
