@@ -13,6 +13,7 @@ Documentation
     * [Fog of War](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Fog-Of-War)
     * [Industry](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Industry)
     * [Formatting](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Formating-rules-and-guidelines)
+    * [Cargo](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Cargo)
 
 * Processes
     * [Game Loop](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/GameLoop-and-Interupts)
