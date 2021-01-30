@@ -17,7 +17,8 @@ Install the [.NET Core 3.1 SKD](https://dotnet.microsoft.com/download/dotnet-cor
 
 
 1. *Clone* the Git Repo.  
-     Emphasis on "Clone" just downloading the source wont work due to a bit of code which grabs the git commit version. 
+     Emphasis on "Clone" just downloading the source wont work due to a bit of code which grabs the git commit version.  
+     ie: `git clone https://github.com/Pulsar4xDevs/Pulsar4x.git` from the commandline.  
 
 2. Open the solution file "Pulsar4X\Pulsar4X.sln". in Monodevelop, Visual Studio, or Rider.
 
