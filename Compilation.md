@@ -1,5 +1,5 @@
 # Instructions:
-First check the platform specfic section for
+First check the platform specific section for
 
 #### [Windows](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#windows-1)
 #### [Linux](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Compilation#linux-1)
@@ -9,11 +9,11 @@ And follow any instructions there.
 
 
 NOTE:  
-You WILL run into problems if your regional settings use comma for decimals and dots for neumeric seperation. this is a known [issue]( https://github.com/Pulsar4xDevs/Pulsar4x/issues/291) that will get fixed *eventually* (or you know, if you've done this sort of thing before and want to give it a shot, talk to us, and submit a pull request)  
+
 You'll need a 64-bit PC. (possibly 32-bit Windows could work but some libraries are *not* available on 32-bit Linux.)  
 Linux will need SDL2 installed, though windows should work with the included SDL2 libs.  
-
-Install the [.NET Core 3.1 SKD](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+I've just updated to .net6 (Nov 2021) to take advantage of hotreloading.
+Install the [.NET6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) (or higher)
 
 
 1. *Clone* the Git Repo.  
@@ -38,16 +38,18 @@ The IDE will have a number of errors but build the solution anyway, VS will get 
 # Windows
 
 ## Details 
+
+***
 To compile and debug Pulsar4x we recommend minimum VisualStudio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
 
-When cloning the project in visual studios, download the 3.1x version of the .NET Core SDK (not just the runtime) and run the ImgGui project
+When cloning the project in visual studios, download the .NET6 SDK (not just the runtime) and run the ImgGui project
 
 ### [.NET Core 3.1 SKD](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 
 # Linux
 
 ## Instructions (Se5a)
-For linux I'd recommend Rider over Monodevelop due to MS appearing to be playing the Embrace Extend Extinguish game. (mostly due to just not caring enough about the Linux platform to put the effort into monodevelop debugging.  
+For linux I'd recommend Rider over Monodevelop due to MS appearing to be playing the Embrace Extend Extinguish game. (mostly due to just not caring enough about the Linux platform to put the effort into monodevelop debugging.  Not sure if MD even supports .net6 MS seems to have done the Embrace Extend Extinguish thing with MD.
 
 
 
@@ -55,8 +57,14 @@ For the current UI to work, you'll need SDL version 2.0.5 or higher, if you're r
 Note, you may have a permissions problem that I've been unable to fully figure out [that's mentioned in this issue](https://github.com/Pulsar4xDevs/Pulsar4x/issues/216
 )
 
+## .Net terminal building
+
+from the folder with the pulsar4x.sln `dotnet build`
+from the folder with the Pulsar4X.ECSLib.csproj `dotnet watch` (will run with hotreloading, allowing you to edit the code, and it will update the game when saving)
+
+
 ## Instructions (Terminal on a Debian-based OS) (Houkime)
-Note, these instructions are old and havint been updated since the switch over from .net 4.7 to dotnet core.
+Note, these instructions are old and havint been updated since the switch over from .net 4.7 to dotnet core. I think this section should maybe be deleted now...
 
 I (Houkime) wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
 There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
