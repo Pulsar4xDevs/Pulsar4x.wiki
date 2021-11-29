@@ -7,10 +7,9 @@ This is a fairly complex system since each game 'tick' can be a variable length 
 
 # The Gameloop has three classes.
 
-### TimeLoop:
-TimeLoop.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/Pulsar4X/Pulsar4X.ECSLib/GameLoop/TimeLoop.cs  
-This is the primary loop / pulse. - maybe look at renaming it to something else.
-
+### MasterTimePulse:
+MasterTimePulse.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/Pulsar4X/Pulsar4X.ECSLib/GameLoop/MasterTimePulse.cs  
+This is the primary loop / pulse. 
 ### The ManagerSubPulse:
 ManagerSubPulse.cs: https://github.com/Pulsar4xDevs/Pulsar4x/blob/Master/Pulsar4X/Pulsar4X.ECSLib/GameLoop/ManagerSubPulse.cs  
 This handles the pulses on each entity manager or star system.
