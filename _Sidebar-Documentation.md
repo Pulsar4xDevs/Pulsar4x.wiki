@@ -10,6 +10,7 @@ Documentation
     * [Networking](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Network-Play)
     * [Sensors And Detection](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Sensors-And-Detection)
     * [Movement](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Ship-Movement)
+    * [Orbits](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Orbits)
     * [Fog of War](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Fog-Of-War)
     * [Industry](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Industry)
     * [Formatting](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Formating-rules-and-guidelines)
