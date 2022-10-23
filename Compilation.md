@@ -115,9 +115,19 @@ Although technically I (Houkime) can (there are packages for mono in official Ar
 If you are interested in having and maintaining an AUR package (for Arch Linux, Manjaro and other Arch-based distros), I (Houkime) can prepare an initial PKGBUILD for you to own and maintain.
 
 # Mac
-## Currently we don't have anyone on the dev team who uses mac. in theory it should be able build and run, but we have no idea the problems if any that will pop up, or what specific libraries you'll need. you'll likely need to install SDL 2.0.5
-### Notes (Se5a)
-mono + GTK + Xamarin Studio http://www.monodevelop.com/download/
+Fenobus managed to compile and run on mac M1:
+STEPS used to compile on mac 
+1) Download and install VS2022 for Mac https://www.visualstudio.com/vs/visual-studio-mac/
+2) Download and install dotnet 6.0.100 https://download.visualstudio.microsoft.com/download/pr/ed60d37e-7842-4fc2-8250-2bd66073d79e/725d486e04d27e45d2b41c687dc35f49/dotnet-sdk-6.0.100-osx-arm64.pkg
+3) Download the latest sdl here (tar.gz) https://github.com/libsdl-org/SDL/releases/tag/release-2.24.1
+- On a terminal, cd to the folder and run the following commands:
+./configure
+make
+make install
+4) Download imgui from here: https://github.com/mellinoe/ImGui.NET/blob/master/deps/cimgui/osx/cimgui.dylib
+5) Rename file to libcimgui (remove dylib extension), then copy and paste in Pulsar4X.ImGuiNetUI/bin/Debug/net6.0
+6) Open VScode sln file, Clean build folder, build and run
+
 
 # General
 ### Other IDE options
