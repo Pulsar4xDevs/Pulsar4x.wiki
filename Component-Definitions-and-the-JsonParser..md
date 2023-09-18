@@ -1,14 +1,12 @@
-quick dirty info on creating components and the Json Parsing.    
-
 ***
 ! Note stuff may change, consider this info blutacked and written in pencil only !
 don't go making a whole bunch of components without expecting to have to modify them later.
 
 this is currently a little out of date, some minor things have changed or been renamed. se5a will get around to updating this soon... he promises...
 ***
-The parser uses NCalc http://ncalc.codeplex.com/
-allong with the default built in functions found here:
-http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+The parser uses NCalc https://github.com/ncalc/ncalc/
+along with the default built in functions found here:
+https://github.com/ncalc/ncalc/wiki/Functions
 
 There are also some custom ones created for use in Pulsar Json files.
 
@@ -28,7 +26,7 @@ Returns the Level that a faction currently has researched to for this Tech:
 
 ### Tech Formula
 Currently there are only the built in formula found here:
-http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+https://github.com/ncalc/ncalc/wiki/Functions
 
 ### Tech Json Example ###
     "Name": "Maximum Engine Power Modifier",
@@ -92,7 +90,7 @@ As of this writing there are:
 
 ### ComponentSD Formula ###
 As well as the built in ones found here:
-http://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+https://github.com/ncalc/ncalc/wiki/Functions
 We also have:
 - Ability(int index) this returns the ability at the given index
 - Ability('Ability Name') this returns the ability of the given name. 
