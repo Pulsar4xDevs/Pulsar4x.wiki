@@ -1,14 +1,16 @@
-***
-! Note stuff may change, consider this info blutacked and written in pencil only !
-don't go making a whole bunch of components without expecting to have to modify them later.
+The Json parser uses NCalc https://github.com/ncalc/ncalc/ and comes with builtin functions: https://github.com/ncalc/ncalc/wiki/Functions
 
-this is currently a little out of date, some minor things have changed or been renamed. se5a will get around to updating this soon... he promises...
-***
-The parser uses NCalc https://github.com/ncalc/ncalc/
-along with the default built in functions found here:
-https://github.com/ncalc/ncalc/wiki/Functions
-
-There are also some custom ones created for use in Pulsar Json files.
+In addition we've added a number of custom functions:
+| Function Name | Arguments |
+| ------------- | --------- |
+| Ability | (string) Name of another attribute on the component |
+| EnumDict | (string) Type name of the enum |
+| TechData | (GuidString) Guid of the Tech |
+| TechLevel | (GuidString) Guid of the Tech |
+| CargoType | (GuidString) Guid of the CargoType |
+| GuidString | (string) Guid in string format |
+| AtbConstrArgs | List of arguments used in associated datablob constructor |
+| ExhaustVelocityLookup | (GuidString) Guid of an ICargoable that has an ExhaustVelocityFormula |
 
 ## TechSD 
 TechSD is fairly straightforward and simple.
