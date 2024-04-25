@@ -34,3 +34,5 @@ Documentation
     * [Traversing the DataStructure](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Traversing-the-DataStructure)
     * [Unit Tests](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Unit-Tests)
     * [Setting up a ETO Form](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Eto.Forms)
+* Modding
+    * [modInfo.json](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/modInfo.json)
