@@ -28,11 +28,11 @@ Install the [.NET6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) (or 
 
 	c. If you're running Mac: you'll need xamarin studio to compile it for Mac. Let me know, as of 2019.07, this is not yet tested.
 
-4. Set the imguinetUI project as the startup project. 
+4. Set Pulsar4X.Client project as the startup project. 
 
 5. Run/debug to compile and run the project.  
 
-**Important: there are a number of NuGet packages that VS/Monodevelop/Rider should automaticaly get the first time you attempt to build. 
+**Important: there are a number of NuGet packages that VS/Monodevelop/Rider should automatically get the first time you attempt to build. 
 The IDE will have a number of errors but build the solution anyway, VS will get the packages for you.**
 
 # Windows
@@ -40,7 +40,7 @@ The IDE will have a number of errors but build the solution anyway, VS will get 
 ## Details 
 
 ***
-To compile and debug Pulsar4x we recommend minimum VisualStudio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
+To compile and debug Pulsar4x we recommend minimum Visual Studio 2019 Community Edition. We're starting to use a bit of C#6, so 2013 won't even load the newer csproj files. 2015 might work? Xamarin Studio does work under Windows, and the process is the same as for VS2015. Rider also works under windows.
 
 When cloning the project in visual studios, download the .NET6 SDK (not just the runtime) and run the ImgGui project
 
@@ -49,7 +49,7 @@ When cloning the project in visual studios, download the .NET6 SDK (not just the
 # Linux
 
 ## Instructions (Se5a)
-For linux I'd recommend Rider over Monodevelop due to MS appearing to be playing the Embrace Extend Extinguish game. (mostly due to just not caring enough about the Linux platform to put the effort into monodevelop debugging.  Not sure if MD even supports .net6 MS seems to have done the Embrace Extend Extinguish thing with MD.
+For linux I'd recommend Rider over monodevelop due to MS appearing to be playing the Embrace Extend Extinguish game. (mostly due to just not caring enough about the Linux platform to put the effort into monodevelop debugging.  Not sure if MD even supports .net6 MS seems to have done the Embrace Extend Extinguish thing with MD.
 
 
 
@@ -60,11 +60,11 @@ Note, you may have a permissions problem that I've been unable to fully figure o
 ## .Net terminal building
 
 from the folder with the pulsar4x.sln `dotnet build`
-from the folder with the Pulsar4X.ECSLib.csproj `dotnet watch` (will run with hotreloading, allowing you to edit the code, and it will update the game when saving)
+from the folder with the GameEngine.csproj `dotnet watch` (will run with hotreloading, allowing you to edit the code, and it will update the game when saving)
 
 
 ## Instructions (Terminal on a Debian-based OS) (Houkime)
-Note, these instructions are old and havint been updated since the switch over from .net 4.7 to dotnet core. I think this section should maybe be deleted now...
+Note, these instructions are old and haven't been updated since the switch over from .net 4.7 to dotnet core. I think this section should maybe be deleted now...
 
 I (Houkime) wanted to try out Pulsar and have managed to run it from sources on a clean MXLinux machine.
 There is no requirement to have a specific IDE - there is a simpler IDE-agnostic purely terminal way to compile and run, and it can be used for automatic builds.
