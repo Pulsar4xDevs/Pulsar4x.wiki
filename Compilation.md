@@ -13,7 +13,7 @@ NOTE:
 You'll need a 64-bit PC. (possibly 32-bit Windows could work but some libraries are *not* available on 32-bit Linux.)  
 Linux will need SDL2 installed, though windows should work with the included SDL2 libs.  
 I've just updated to .net6 (Nov 2021) to take advantage of hotreloading.
-Install the [.NET6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) (or higher)
+Install the [.NET7.0 SDK](https://dotnet.microsoft.com/download/dotnet/7.0) (or higher)
 
 
 1. *Clone* the Git Repo.  
