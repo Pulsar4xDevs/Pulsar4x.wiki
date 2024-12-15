@@ -22,7 +22,7 @@ Documentation
     * [Authentication](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Authentication)
 * Datatypes
     * [Entities](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Types)
-    * [Attributes](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/AttributeDataBlobs)
+    * [Attributes](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Attributes)
     * [Ships and Colonies](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Components-and-ships-colonies-other-higher-level-entitys)
     * [Commands](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Commands-Orders-and-Actions)
     * [Special](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Special-DataBlobs)
@@ -34,5 +34,5 @@ Documentation
     * [Traversing the DataStructure](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Traversing-the-DataStructure)
     * [Unit Tests](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Unit-Tests)
     * [Setting up a ETO Form](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Eto.Forms)
-* Modding
+* Modding & Json files
     * [modInfo.json](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/modInfo.json)
