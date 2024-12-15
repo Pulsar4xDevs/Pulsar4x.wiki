@@ -1,8 +1,17 @@
-Attributes are classes which give a component its abilities.
+# Attributes are classes which give a component its abilities.
 They inherit from the IComponentDesignAttribute interface.
 
-These classes also used to inherit from BaseDatablob making them datablobs, while this is no longer the case, there is still some older code where the atribute may still inherit from the BaseDatablob and also the Nomenclature (some are still called DB at the end) in this regard this page is a little outdated. 
+### Old Code:
+These classes *used* to inherit from BaseDatablob making them datablobs, while this is no longer the case, there is still some older code where the atribute may still inherit from the BaseDatablob and also the Nomenclature (some are still called DB at the end) in this regard this page is a little outdated. 
 
+### Json relationship:
+A component design attribute is something that gets set on a component at design time, the object is created when a component is designed and is directly referenced in the json, eg:  
+`"AttributeType": "Pulsar4X.Storage.CargoTransferAtb"`  
+`AttributeType` here references the `CargoTransferAtb` which inherits from `IComponentDesignAttribute`.  
+The json `PropertyFormula` is used to create the constructor parameters:  
+`"PropertyFormula": "AtbConstrArgs(PropertyValue('Transfer Rate'), PropertyValue('Transfer Range'))",`  
+
+## Specific Atb objects:
 
 ### MineResourcesAtbDB
 Stores a dictionary of raw mineral guid, and the amount that resource can be mined each econ tick:  
