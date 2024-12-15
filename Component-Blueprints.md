@@ -78,133 +78,95 @@ We also have:
 - Fighter             
 
 ### Component Json Example: Engine ###
-    "Name": "Engine",
-    "Description": "Moves a ship",
-    "ID": "e76bd999-ecd7-4511-ad41-6d0c59ca97e6",
-    "SizeFormula": "Ability(0)",
-    "SizeGuiHint": "GuiSelectionMaxMin",
-    "HTKFormula": "Max(1, [Size] / 100)",
-    "HTKGuiHint": "GuiTextDisplay",
-    "CrewReqFormula": "[Size]",
-    "CrewReqGuiHint": "GuiTextDisplay",
-    "MineralCostFormula": {
-    "List": [
+```
+{
+  "Type": "ComponentTemplate",
+  "Payload": {
+    "UniqueID": "conventional-engine",
+    "Name": "Conventional Rocket Engine",
+    "Formulas": {
+      "Description": "A Newtonian Thruster",
+      "Mass": "PropertyValue('Mass')",
+      "Volume": "Max(1, [Mass] / 150)",
+      "HTK": "Max(1, [Mass] / 100)",
+      "CrewReq": "0",
+      "ResearchCost": "[Mass] * 0.5",
+      "CreditCost": "[Mass]",
+      "BuildPointCost": "[Mass]"
+    },
+    "ResourceCost": {
+      "stainless-steel": "[Mass] * 0.15",
+      "titanium": "[Mass] * .25",
+      "aluminium": "[Mass] * .3",
+      "tungsten": "[Mass] * .05",
+      "copper": "[Mass] * .25"
+    },
+    "ComponentType": "Engine",
+    "MountType": "ShipComponent, ShipCargo, Fighter",
+    "CargoTypeID": "general-storage",
+    "IndustryTypeID": "component-construction",
+    "Properties": [
       {
-        "Key": "2d4b2866-aa4a-4b9a-b8aa-755fe509c0b3",
-        "Value": "[Size] * 8"
+        "Name": "Mass",
+        "Units": "kg",
+        "DescriptionFormula": "'The size of the engine in kg'",
+        "GuiHint": "GuiSelectionMaxMinInt",
+        "MaxFormula": "TechData('tech-conventional-engine-max-size')",
+        "MinFormula": "TechData('tech-conventional-engine-min-size')",
+        "StepFormula": "1",
+        "PropertyFormula": "250"
+      },
+      {
+        "Name": "Exhaust Velocity",
+        "Units": "m/s",
+        "DescriptionFormula": "'Specific Impulse in m/s, can be increased by research'",
+        "GuiHint": "GuiTextDisplay",
+        "PropertyFormula": "ExhaustVelocityLookup(PropertyValue('Fuel Type')) + TechData('tech-conventional-engine-exhaust-velocity')"
+      },
+      {
+        "Name": "Thrust",
+        "Units": "N",
+        "DescriptionFormula": "'The maximum thrust output of this engine'",
+        "GuiHint": "GuiTextDisplay",
+        "PropertyFormula": "PropertyValue('Exhaust Velocity') * PropertyValue('Fuel Consumption')"
+      },
+      {
+        "Name": "Fuel Type",
+        "DescriptionFormula": "'The type of fuel the engine burns'",
+        "GuiHint": "GuiFuelTypeSelection",
+        "GuidDictionary": {
+          "fuel-storage": "'conventional'"
+        },
+        "PropertyFormula": "GuidString('rp-1')"
+      },
+      {
+        "Name": "Fuel Consumption",
+        "Units": "kg/s",
+        "DescriptionFormula": "'Fuel Consumption per second'",
+        "GuiHint": "GuiTextDisplay",
+        "PropertyFormula": "[Mass] * 0.3 * TechData('tech-conventional-engine-fuel-consumption')"
+      },
+      {
+        "Name": "DataBlob",
+        "DescriptionFormula": "''",
+        "GuiHint": "None",
+        "PropertyFormula": "AtbConstrArgs(PropertyValue('Exhaust Velocity'), PropertyValue('Fuel Type'), PropertyValue('Fuel Consumption'))",
+        "AttributeType": "Pulsar4X.Movement.NewtonionThrustAtb"
+      },
+
+      {
+        "Name": "Sensor Signature",
+        "Units": "unknown",
+        "DescriptionFormula": "''",
+        "GuiHint": "None",
+        "PropertyFormula": "AtbConstrArgs(3500, PropertyValue('Thrust'))",
+        "AttributeType": "Pulsar4X.Sensors.SensorSignatureAtb"
       }
     ]
-    },
-    "MineralCostGuiHint": "GuiTextDisplay",
-    "ResearchCostFormula": "[Size] * 10",
-    "ResearchCostGuiHint": "None",
-    "CreditCostFormula": "[Size]",
-    "CreditCostGuiHint": "GuiTextDisplay",
-    "MountType": {
-    "List": [
-      {
-        "Key": "ShipComponent",
-        "Value": true
-      },
-      {
-        "Key": "ShipCargo",
-        "Value": true
-      },
-      {
-        "Key": "PlanetFacility",
-        "Value": false
-      },
-      {
-        "Key": "PDS",
-        "Value": false
-      }
-    ]
-    },
-    "ComponentAbilitySDs": [
-    {
-      "Name": "Engine Size",
-      "Description": "",
-      "GuiHint": "GuiSelectionMaxMin",
-      "MaxFormula": "2500",
-      "MinFormula": "1",
-      "AbilityFormula": "250"
-    },
-    {
-      "Name": "Engine Type",
-      "Description": "Type of engine Tech",
-      "GuiHint": "GuiTechSelectionList",
-      "GuidDictionary": {
-        "List": [
-          {
-            "Key": "35608fe6-0d65-4a5f-b452-78a3e5e6ce2c",
-            "Value": ""
-          },
-          {
-            "Key": "c827d369-3f16-43ef-b112-7d5bcafb74c7",
-            "Value": ""
-          },
-          {
-            "Key": "db6818f3-99e9-46c1-b903-f3af978c38b2",
-            "Value": ""
-          },
-          {
-            "Key": "f3f10e56-9345-40cc-af42-342e7240355d",
-            "Value": ""
-          }
-        ]
-      },
-      "AbilityFormula": "TechData('f3f10e56-9345-40cc-af42-342e7240355d')"
-    },
-    {
-      "Name": "Engine Consumption vs Power",
-      "Description": "More Powerfull engines are less efficent for a given size",
-      "GuiHint": "GuiSelectionMaxMin",
-      "MaxFormula": "TechData('b8ef73c7-2ef0-445e-8461-1e0508958a0e')",
-      "MinFormula": "TechData('08fa4c4b-0ddb-4b3a-9190-724d715694de')",
-      "AbilityFormula": "1"
-    },
-    {
-      "Name": "Engine Power",
-      "Description": "Move Power for ship",
-      "GuiHint": "None",
-      "AbilityFormula": "Ability(1) * [Size]"
-    },
-    {
-      "Name": "Engine Power",
-      "Description": "Move Power for ship",
-      "GuiHint": "None",
-      "AbilityFormula": "DataBlobArgs(Ability(3))",
-      "AbilityDataBlobType": "Pulsar4X.ECSLib.EnginePowerDB"
-    },
-    {
-      "Name": "Fuel Consumption",
-      "Description": "From Tech",
-      "GuiHint": "None",
-      "AbilityFormula": "TechData('8557acb9-c764-44e7-8ee4-db2c2cebf0bc') * Pow(Ability(3), 2.25)"
-    },
-    {
-      "Name": "Fuel Consumption",
-      "Description": "Size Mod",
-      "GuiHint": "GuiTextDisplay",
-      "AbilityFormula": "DataBlobArgs(Ability(3) - Ability(3) * [Size] * 0.002)",
-      "AbilityDataBlobType": "Pulsar4X.ECSLib.FuelUseDB"
-    },
-    {
-      "Name": "Thermal Signature Reduction",
-      "Description": "",
-      "GuiHint": "GuiSelectionMaxMin",
-      "MaxFormula": "0",
-      "MinFormula": "0.5",
-      "AbilityFormula": "0"
-    },
-    {
-      "Name": "Thermal Signature",
-      "Description": "",
-      "GuiHint": "GuiTextDisplay",
-      "AbilityFormula": "DataBlobArgs(Ability(3) * Ability(7),0)",
-      "AbilityDataBlobType": "Pulsar4X.ECSLib.SensorSignatureDB"
-    }
-    ]
+  }
+}
+```
+
 
 
 ## ComponentTemplateSD is made up of a list of ComponentTemplateAbilitySD:
