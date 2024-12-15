@@ -36,3 +36,4 @@ Documentation
     * [Setting up a ETO Form](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Eto.Forms)
 * Modding & Json files
     * [modInfo.json](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/modInfo.json)
+    * [Component Json Parsing](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Component-Definitions-and-the-JsonParser.)
