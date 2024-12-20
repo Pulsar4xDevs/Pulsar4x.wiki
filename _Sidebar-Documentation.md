@@ -22,7 +22,7 @@ Documentation
     * [Authentication](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Authentication)
 * Datatypes
     * [Entities](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Types)
-    * [Attributes](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Attributes)
+    * [Attributes](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/IComponentDesignAttribute)
     * [Abilities](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/IAbilityDescription)
     * [ComponentAbilityState](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/ComponentAbilityState)
     * [Ships and Colonies](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Components-and-ships-colonies-other-higher-level-entitys)
