@@ -23,6 +23,7 @@ Documentation
 * Datatypes
     * [Entities](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Types)
     * [Attributes](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Attributes)
+    * [Abilities](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/IAbilityDescription)
     * [Ships and Colonies](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Components-and-ships-colonies-other-higher-level-entitys)
     * [Commands](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Entity-Commands-Orders-and-Actions)
     * [Special](https://github.com/Pulsar4xDevs/Pulsar4x/wiki/Special-DataBlobs)
