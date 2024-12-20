@@ -1,5 +1,6 @@
-# Attributes are classes which give a component its abilities.
-They inherit from the IComponentDesignAttribute interface.
+# Attributes are any class that inherits from `IComponentDesignAttribute` 
+they give components and entities their abilities.
+
 
 ### Old Code:
 These classes *used* to inherit from BaseDatablob making them datablobs, while this is no longer the case, there is still some older code where the atribute may still inherit from the BaseDatablob and also the Nomenclature (some are still called DB at the end) in this regard this page is a little outdated. 
