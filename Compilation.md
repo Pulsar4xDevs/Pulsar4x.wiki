@@ -6,7 +6,7 @@
 
 Once you you have the repository ready simply:
 ```
-cd Pulsar4x/Pulsar4X/Pulsar4X.Client
+cd Pulsar4x/Pulsar4X/Pulsar4X.Client.Host
 ```
 ```
 dotnet run
